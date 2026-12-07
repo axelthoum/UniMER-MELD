@@ -1,0 +1,5 @@
+projection,d_in,d_out,matrices,poids d'origine (gelés),LoRA par matrice,LoRA total
+q_proj,640,1024,18,11796480,13312,239616
+k_proj,640,256,18,2949120,7168,129024
+v_proj,640,256,18,2949120,7168,129024
+o_proj,1024,640,18,11796480,13312,239616

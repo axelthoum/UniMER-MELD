@@ -1,0 +1,801 @@
+slot,Emotion,n_context,context_json,Utterance
+0,neutral,3,"[""So are you coming to Gary's thing tonight?"", ""Which thing?"", ""His birthday. At the bowling alley on Ninth.""]",What time does it start?
+1,neutral,1,"[""Did anybody call while I was out?""]",Your mom. Twice.
+2,joy,2,"[""Okay, close your eyes. Hold out your hands."", ""Wait, is it alive? Please tell me it's not alive.""]","Oh my God, concert tickets! You remembered!"
+3,joy,1,"[""I talked to the landlord. He's fixing the heat tomorrow.""]",Finally! No more sleeping in my coat!
+4,disgust,0,[],"Ew, who left tuna in the microwave?"
+5,sadness,2,"[""So did you hear back from the gallery?"", ""Yeah, they called this morning.""]",They went with somebody else. Again.
+6,neutral,3,"[""I need to return this sweater."", ""What's wrong with it?"", ""It's itchy. And it makes me look like a sofa.""]",Got the receipt?
+7,disgust,3,"[""Mark asked me out again."", ""Isn't he still married?"", ""Technically, yeah. He says it's 'complicated.'""]","Oh, that is so sleazy. Tell him to get lost."
+8,neutral,3,"[""Where'd you put the extension cord?"", ""Hall closet, I think."", ""I looked there.""]",Under the sink?
+9,neutral,3,"[""The dry cleaner closes at six, right?"", ""Six thirty on Thursdays."", ""Today's Thursday?""]","Yeah, it's Thursday."
+10,neutral,1,"[""Hey, is this seat taken?""]","No, go ahead."
+11,neutral,3,"[""So I start the new job Monday."", ""The one at the bank?"", ""No, the bank was last month. This is the insurance place.""]","Oh, right. Downtown?"
+12,surprise,3,"[""I have something to tell you guys."", ""Okay..."", ""I sold the van.""]",You what?!
+13,neutral,3,"[""Can you grab milk on your way home?"", ""Regular or the skim stuff?"", ""Whatever they have.""]",Okay. Anything else?
+14,neutral,3,"[""My cousin's coming to stay for a week."", ""Here? Where's he gonna sleep?"", ""The couch, I guess.""]","Well, I'll move my stuff off it then."
+15,neutral,2,"[""Is this the line for tickets?"", ""I think so. Or the bathroom, I can't really tell.""]",I'll go ask.
+16,disgust,3,"[""Want some of my sandwich?"", ""What's in it?"", ""Peanut butter, pickles and sardines.""]",Ugh! That's disgusting. Get it away from me.
+17,neutral,2,"[""How was the meeting?"", ""Long. They want the report by Friday now.""]",The budget one?
+18,neutral,3,"[""I'm thinking about getting bangs."", ""Really?"", ""Yeah, just something different, you know?""]",Okay. Where would you get them done?
+19,neutral,3,"[""The super said he'll come by around noon."", ""For the leak?"", ""And the window in the bedroom.""]",Noon's fine.
+20,neutral,3,"[""What are you reading?"", ""It's a book about submarines."", ""Since when do you like submarines?""]",My dad gave it to me.
+21,neutral,1,"[""You want regular or decaf?""]","Regular, please."
+22,neutral,3,"[""We're doing Thanksgiving at my sister's this year."", ""In Jersey?"", ""Yeah, she just bought a house in Hoboken.""]",Are you driving or taking the train?
+23,neutral,3,"[""I've been looking at apartments in Brooklyn."", ""How are they?"", ""Bigger. Cheaper. Further.""]",How long's the commute?
+24,neutral,3,"[""Do you know where the remote is?"", ""Did you check the couch?"", ""Twice.""]",Then I don't know. Maybe the kitchen.
+25,surprise,1,"[""Hey, so I got married last weekend.""]",Married? To who?!
+26,anger,3,"[""Did you use my razor again?"", ""Maybe. Just on my legs."", ""Just on your legs?!""]","That's my face razor! How many times, huh?"
+27,neutral,3,"[""So what did the doctor say?"", ""Just a sprain. I have to keep it up for a few days."", ""Do you need anything from the store?""]","Maybe some ice, and if you pass the newsstand, could you grab me the paper and a crossword book?"
+28,neutral,3,"[""Okay, who ordered the veggie burger?"", ""That's me."", ""And the fries?""]",Those are his.
+29,neutral,3,"[""I'm going to the laundromat."", ""Can you take my towels?"", ""Fine, but you're folding them.""]",Deal.
+30,anger,3,"[""Where's my car?"", ""Okay. Don't freak out."", ""Kevin needed it for a couple of hours.""]",Kevin?! You gave my keys to Kevin without asking me?
+31,anger,3,"[""Hey, about the rent..."", ""Don't tell me."", ""I'm gonna be a little short again this month.""]","Again? That's three months in a row, Danny!"
+32,joy,2,"[""So? Did they like your pitch?"", ""They loved it. They want to see more.""]",See? I told you they'd love it! This is huge!
+33,anger,3,"[""Excuse me, I've been waiting for forty minutes."", ""Sir, we're very busy tonight."", ""I can see three empty tables right there.""]",This is ridiculous. I want to talk to the manager.
+34,neutral,3,"[""Can I borrow your black jacket for Saturday?"", ""The leather one?"", ""No, the wool one.""]","Sure, it's on the back of my door."
+35,anger,3,"[""I may have told your mom about the trip."", ""Which part?"", ""All of it.""]","Oh, great! Thanks a lot! Now I'll never hear the end of it!"
+36,neutral,3,"[""What's that smell?"", ""I'm making soup."", ""What kind?""]",Lentil. Grandma's recipe.
+37,sadness,3,"[""Did you call the vet?"", ""Yeah. They said there was nothing they could do."", ""I'm so sorry, sweetie.""]",He was the only one in this whole city who was always happy to see me when I came home.
+38,joy,3,"[""Okay, everybody, I have an announcement."", ""You're finally moving out?"", ""No! I'm gonna be in a commercial!""]",That's fantastic! Can we come watch you film it?
+39,neutral,1,"[""Do you guys want to split a cab?""]",Sure. Which way are you going?
+40,joy,3,"[""I can't believe you made this."", ""It's just lasagna."", ""It's the best lasagna I've ever had.""]","Aw, you're sweet. Have some more, there's plenty!"
+41,anger,3,"[""You're late."", ""I know, the subway was..."", ""You're always late, and it's always the subway.""]","I'm not doing this anymore. Next time I'm leaving without you, and you can find your own way there!"
+42,neutral,3,"[""How do you turn this thing on?"", ""There's a button on the back."", ""The big one?""]","No, the little red one."
+43,neutral,3,"[""I signed up for a pottery class."", ""Oh yeah? When is it?"", ""Tuesday nights.""]",Is that the place on Bleecker?
+44,surprise,3,"[""So, uh, Linda and I broke up."", ""Oh, I'm sorry."", ""And she's dating my brother now.""]",Your brother? Seriously?
+45,neutral,3,"[""Hey, you got mail."", ""Anything good?"", ""Mostly bills. And something from your dentist.""]",Just put it on the counter.
+46,neutral,3,"[""We need to figure out who's bringing what."", ""I'll do drinks."", ""Okay, and I'll do the salad.""]",Then I guess I'm on dessert.
+47,neutral,3,"[""What floor is she on?"", ""Eleventh, I think."", ""Elevator's out.""]","So, stairs."
+48,neutral,2,"[""Is Paul still at the office?"", ""He left about an hour ago.""]","Okay, I'll try his cell."
+49,disgust,3,"[""I found this in the back of the fridge."", ""What is it?"", ""I think it used to be cheese.""]",Ew! It's fuzzy!
+50,neutral,3,"[""So how was the interview?"", ""Okay, I guess. They asked a lot about spreadsheets."", ""Do you know spreadsheets?""]",A little. I took a class once.
+51,neutral,0,[],"Hey, has anyone seen my keys?"
+52,neutral,1,"[""What are you doing this weekend?""]",Probably just helping my dad move some furniture.
+53,anger,3,"[""Who ate the Chinese food?"", ""Was that yours?"", ""I thought it was up for grabs.""]",My name was on it! In marker!
+54,neutral,3,"[""I'm gonna run to the bank."", ""Can you drop this off at the post office?"", ""Where is it?""]","It's on the corner of Fifth and Twelfth, right across from that deli where we got bagels that one time."
+55,joy,0,[],Ha! I won! I finally beat you!
+56,neutral,2,"[""How long have you two known each other?"", ""Since, what, high school?""]","Junior high, actually."
+57,surprise,3,"[""Guess who I ran into at the deli?"", ""Who?"", ""Your ex-wife. With a baby.""]",A baby?!
+58,surprise,3,"[""How much was the dress?"", ""Don't be mad."", ""Just tell me.""]",Eight hundred dollars?!
+59,neutral,3,"[""Who's the guy in the picture?"", ""That's my uncle Frank."", ""The one in Ohio?""]","No, that's Ray. Frank lives in Florida."
+60,sadness,3,"[""Did you talk to her?"", ""Yeah."", ""And?""]",She's moving to Seattle. She already took the job.
+61,sadness,3,"[""So nobody came to your show?"", ""My mom came."", ""Well, that's something.""]",She left at intermission.
+62,joy,1,"[""I got you the big room for the weekend. Ocean view.""]","Oh, you're the best! I could kiss you!"
+63,neutral,3,"[""Are you using the bathroom?"", ""I'll be out in a minute."", ""I need to leave in ten.""]","Okay, okay. Almost done."
+64,joy,1,"[""Guess what? The doctor says the baby's totally healthy.""]",Healthy? That's the best news ever!
+65,neutral,2,"[""What did you think of the movie?"", ""It was long. I liked the music.""]","Yeah, I didn't really get the ending."
+66,neutral,0,[],"I'm gonna grab a coffee, you want anything?"
+67,neutral,1,"[""When's your flight?""]",Tomorrow at seven.
+68,joy,3,"[""Is that what I think it is?"", ""Maybe."", ""Did you seriously get the puppy?""]",Yes! Meet Pickles! Isn't he the cutest?
+69,neutral,3,"[""I think the waiter forgot us."", ""Should we flag him down?"", ""He's on his break, I think.""]",Let's just give it five more minutes.
+70,neutral,0,[],"So, did you finish the crossword?"
+71,surprise,3,"[""I've been taking dance lessons."", ""Okay."", ""For about two years now.""]",Two years?!
+72,neutral,0,[],The game starts at eight.
+73,neutral,0,[],"Okay, so what's the plan?"
+74,surprise,3,"[""Hey, isn't that your boss?"", ""Where?"", ""On the TV. He's being arrested.""]",Oh my God! Mr. Hendricks?!
+75,neutral,1,"[""What's the wifi password?""]",It's on the fridge.
+76,neutral,1,"[""You're going to the wedding Saturday, right?""]","Yeah, I'm driving up with my parents on Friday, so I'll probably stay over at my aunt's place."
+77,neutral,0,[],Where are we meeting them?
+78,neutral,3,"[""I need a new phone."", ""What happened to the old one?"", ""I dropped it in the river.""]",There's a store on Broadway that's pretty cheap.
+79,joy,1,"[""They said yes! We got the apartment!""]",Yay! I'm so excited!
+80,anger,3,"[""Have you seen my blue sweater?"", ""Funny story."", ""No. No funny story.""]",Tell me you didn't put it in the dryer!
+81,neutral,2,"[""How many people are coming?"", ""About twenty, if everyone shows up.""]",So we need more chairs.
+82,surprise,0,[],Whoa! Is that a tattoo?
+83,sadness,2,"[""Are you gonna eat that?"", ""I'm not really hungry.""]",I keep thinking about Grandpa. His chair's just... empty now.
+84,joy,3,"[""So the band needs a new singer."", ""And?"", ""And they want you.""]",Yes! Yes! I've waited my whole life for this!
+85,neutral,0,[],Did you lock the door?
+86,surprise,3,"[""Can you keep a secret?"", ""Of course."", ""Steve proposed. And I said no.""]",You said no?!
+87,disgust,3,"[""He picked his teeth with my fork."", ""No."", ""And then he put it back on my plate.""]","Oh, gross! Please tell me you didn't use it after that."
+88,joy,3,"[""How was the honeymoon?"", ""Perfect. The beach, the food, everything."", ""You look so tan!""]",I know! We didn't want to come home!
+89,sadness,3,"[""You okay?"", ""I saw Jen today."", ""And?""]",She didn't even recognize me. Walked right past me.
+90,neutral,2,"[""Do you want the window or the aisle?"", ""Doesn't matter to me.""]","Aisle, then."
+91,anger,2,"[""Can you turn that music down?"", ""It's not even that loud.""]",It's two in the morning! Some of us have jobs!
+92,anger,3,"[""You told Mike I was seeing someone?"", ""It just slipped out."", ""It just slipped out?""]",That was the one thing I asked you not to do!
+93,anger,3,"[""The cable's out again."", ""Did you call them?"", ""I've been on hold for an hour.""]",Unbelievable. We pay these people every single month!
+94,neutral,3,"[""Is it gonna rain today?"", ""They said maybe this afternoon."", ""Should I bring an umbrella?""]",Might as well.
+95,neutral,3,"[""I'm going to the hardware store."", ""Can you get lightbulbs?"", ""What kind?""]",The little ones for the bathroom.
+96,neutral,3,"[""How's your sister doing?"", ""She's good. She's in Boston now."", ""What's she doing there?""]","Grad school. Something with engineering, bridges maybe, I'm not sure, she explained it at Christmas."
+97,surprise,3,"[""My parents are getting back together."", ""Wait, I thought your dad remarried."", ""He did. He's leaving her.""]",Whoa. For your mom?
+98,neutral,3,"[""Excuse me, do you work here?"", ""Yes ma'am, can I help you?"", ""I'm looking for the cookbooks.""]","Second floor, by the escalator."
+99,neutral,3,"[""What's that?"", ""A plant."", ""I can see it's a plant.""]",It's a fern. It needs a lot of light.
+100,joy,0,[],"Oh, I love this song! Turn it up!"
+101,sadness,1,"[""Are you still going to the reunion?""]",Nah. Nobody's gonna remember me anyway.
+102,neutral,3,"[""I told Rob we'd help him paint on Sunday."", ""What time?"", ""He said around ten.""]",Do we need to bring brushes?
+103,surprise,3,"[""So I went on a date with the guy from the laundromat."", ""The one with the ponytail?"", ""He cut it off. For me.""]",He cut it off? Really?
+104,sadness,3,"[""Hey, did you get the part?"", ""They gave it to the other guy."", ""The one with the accent?""]","Yeah. I really thought this was the one, you know?"
+105,surprise,1,"[""I'm forty today.""]",Forty? No way!
+106,neutral,3,"[""Are those new glasses?"", ""Yeah, I got them last week."", ""They look different.""]","They're the same frames, just a new prescription."
+107,surprise,3,"[""I just saw Tom in the hallway."", ""So?"", ""He was wearing a dress.""]",What? Tom?
+108,joy,3,"[""Mom called."", ""And?"", ""She's coming for Christmas, and she's bringing pie.""]","Ooh, the apple one? Yes!"
+109,neutral,0,[],"I'm going to bed. Night, guys."
+110,joy,3,"[""We got the results back."", ""And?"", ""It's benign. Totally nothing.""]","Come here! I knew it was nothing, I just knew it!"
+111,neutral,1,"[""How do you get to the museum from here?""]",Take the six to Eighty-Sixth and walk west.
+112,neutral,1,"[""Did you finish with the stapler?""]","Yeah, here."
+113,surprise,3,"[""Where'd you get the new TV?"", ""I won it."", ""At poker. Against my dentist.""]",Your dentist?!
+114,neutral,3,"[""We're out of coffee filters."", ""Use a paper towel."", ""Does that work?""]",It's worked for me.
+115,joy,1,"[""I passed! I passed the bar exam!""]",Ahh! You're a lawyer! A real lawyer!
+116,surprise,3,"[""My landlord's selling the building."", ""So you have to move?"", ""No, he wants to sell it to me.""]",To you? With what money?
+117,anger,3,"[""Hey, can I borrow fifty bucks?"", ""You still owe me a hundred from March."", ""I'm good for it.""]","No, you're not! You're never good for it!"
+118,surprise,0,[],Is that snow? In April?
+119,neutral,2,"[""Do you need a ride to the airport?"", ""No, I'm taking a cab.""]",Okay. Call me when you land.
+120,neutral,3,"[""What's on TV tonight?"", ""There's the game, or some movie about a dog."", ""Which channel's the game?""]",Four.
+121,neutral,3,"[""I'm thinking of getting a cat."", ""You're allergic."", ""To some cats.""]",Which ones?
+122,neutral,3,"[""I'm heading out."", ""Where to?"", ""My aunt's. She needs help with her computer.""]",Tell her I said hi.
+123,neutral,3,"[""Do you have change for a twenty?"", ""I've got two tens."", ""That works.""]",Here you go.
+124,surprise,3,"[""How'd the date go?"", ""Fine. We're getting married."", ""Ha, very funny.""]","Wait, you're serious?"
+125,surprise,1,"[""I quit my job today.""]",You quit?!
+126,neutral,0,[],"Okay, so I'll see you at the restaurant at eight."
+127,neutral,1,"[""Did you return the movies?""]",Not yet. Tomorrow.
+128,neutral,3,"[""Who's watching the dog this weekend?"", ""My neighbor said she could."", ""The one upstairs?""]",Across the hall.
+129,joy,3,"[""I made you something."", ""You made me something?"", ""Open it.""]","A scarf! I love it, it's so soft! Did you really knit this yourself? It must have taken you forever!"
+130,joy,3,"[""I've got good news and better news."", ""Okay, good news first."", ""I got the raise.""]",Yes! Drinks are on you tonight!
+131,anger,3,"[""Did you read my diary?"", ""It was open on the table."", ""So you read it?""]","It's private! That means you don't read it, open or not!"
+132,sadness,3,"[""Are you coming to dinner?"", ""I don't think so."", ""Come on, it'll be fun.""]",I just don't feel like being around people.
+133,neutral,3,"[""So what do you do?"", ""I'm a dental hygienist."", ""Oh, where?""]",A small office in Queens.
+134,neutral,3,"[""Did the plumber come?"", ""He came, he left."", ""Did he fix it?""]",He said he needs a part.
+135,anger,3,"[""Who parked in my spot?"", ""I think it's the new guy in 4B."", ""Again?""]",That's it. I'm getting him towed.
+136,neutral,1,"[""What are you having?""]","The turkey club, no tomato."
+137,sadness,3,"[""I got a letter from Dad."", ""What'd he say?"", ""Not much.""]",He's not coming to the wedding. Says he's too busy.
+138,surprise,0,[],"Wait, you're here? I thought you were in Chicago!"
+139,neutral,3,"[""What time's the movie?"", ""Seven fifteen."", ""Do we have time to eat first?""]",If it's quick.
+140,neutral,0,[],"So, um, the guy from the bookstore called."
+141,surprise,1,"[""Mrs. Patel from downstairs? She's ninety-two and she just ran a marathon.""]",Ninety-two?!
+142,anger,3,"[""I'm sorry I missed your recital."", ""You promised."", ""Something came up at work.""]",Something always comes up at work! Every single time!
+143,surprise,1,"[""By the way, I'm moving to Paris.""]",Paris? Since when?
+144,sadness,3,"[""Hey, what's wrong?"", ""Nothing."", ""Come on, tell me.""]","My grandma's house got sold today. I grew up in that house. Every summer, every Christmas... and now it's just gone."
+145,anger,3,"[""Why is there a guy sleeping on our couch?"", ""That's Dwayne, he's a friend."", ""Since when?""]","I don't care who he is, he's not living here!"
+146,neutral,3,"[""Can you hand me the scissors?"", ""These ones?"", ""No, the big ones.""]",Here.
+147,neutral,3,"[""We should get a Christmas tree."", ""Real or fake?"", ""Real, obviously.""]",There's a lot down on Seventh that sells them.
+148,neutral,3,"[""How's the new roommate?"", ""Quiet. Works nights."", ""So you never see him?""]","Pretty much, just on weekends."
+149,anger,0,[],Who keeps leaving the toilet seat up?!
+150,fear,3,"[""Did you hear that?"", ""Hear what?"", ""Something on the fire escape.""]","Oh God. Okay, okay, call somebody. Call the police!"
+151,neutral,3,"[""What's your sign?"", ""Uh, Libra, I think."", ""When's your birthday?""]",October third.
+152,anger,0,[],Hey! Back off!
+153,joy,3,"[""Are you sitting down?"", ""Yes, why?"", ""We're having twins.""]","Twins! Oh, honey!"
+154,neutral,2,"[""Is the pharmacy still open?"", ""Until nine, I think.""]","I'll go after dinner, then."
+155,neutral,3,"[""So which one is yours?"", ""The green one at the end."", ""With the bike out front?""]",That's my neighbor's bike.
+156,joy,3,"[""Did you see the review?"", ""No, what'd it say?"", ""'The funniest show in town.'""]",Ha! Frame it! We're framing that!
+157,surprise,3,"[""Your dad called."", ""My dad? He never calls."", ""He wants to take you to a ball game.""]",Huh. Really?
+158,anger,2,"[""You forgot my birthday."", ""I didn't forget, I just... got the date wrong.""]",You put it in your phone! I watched you do it!
+159,surprise,2,"[""Hey, I found your old yearbook."", ""Oh no. Did you look at it?""]",Is that really you? With a mullet?!
+160,neutral,2,"[""Should I bring wine or beer?"", ""Either one is fine.""]","Cool, I'll get wine."
+161,neutral,1,"[""Hey, what's in the box?""]",Just some old records I'm selling.
+162,neutral,3,"[""I need to get my car inspected."", ""When?"", ""Before the end of the month.""]","The garage on Elm does it without an appointment, but you have to get there before nine or the line goes around the block."
+163,neutral,0,[],"Hey, it's me. Are you home?"
+164,neutral,3,"[""What's the name of that Thai place?"", ""The one by the park?"", ""Yeah.""]",Thai Orchid.
+165,neutral,3,"[""Can you feed my fish while I'm gone?"", ""How often?"", ""Once a day.""]","Sure, no problem."
+166,neutral,3,"[""What are you making?"", ""A list of people for the party."", ""Am I on it?""]","You're right there, under Steve."
+167,neutral,3,"[""Which bus goes to the hospital?"", ""The M15."", ""How often does it come?""]",Every ten minutes.
+168,sadness,3,"[""Did you get the job?"", ""No."", ""Oh, I'm sorry, man.""]","I really needed this one. I don't know how I'm gonna pay rent next month, and I already borrowed from my parents."
+169,neutral,3,"[""Hey, do you still have my drill?"", ""Your drill?"", ""The black one. I lent it to you in June.""]","Oh, right. It's in my closet."
+170,anger,0,[],Would you stop tapping that pen? It's driving me crazy!
+171,anger,1,"[""I didn't think you'd mind if I read your emails.""]",Of course I mind! Who does that?!
+172,joy,3,"[""So Dan finally asked me out."", ""And?"", ""Dinner Saturday. At that French place.""]",A French place? Look at you! I'm so happy for you!
+173,neutral,3,"[""What did you get on the test?"", ""A B-minus."", ""What was the average?""]",About a C.
+174,neutral,1,"[""Do you have a pen I could borrow?""]","Uh, I think there's one in my bag."
+175,joy,2,"[""Look what I found in my old jacket."", ""Is that... a hundred-dollar bill?""]",Yep! Dinner's on me tonight!
+176,fear,1,"[""The boss wants to see you in his office. Now.""]",Oh no. Wh-what did I do? Is this about the copier?
+177,anger,3,"[""I told everyone at work that you'd cater the party."", ""You did what?"", ""They're really excited.""]","You can't just volunteer me for things! I have a job, I have a life, I can't cook for sixty people!"
+178,sadness,3,"[""You're packing already?"", ""My flight's at six."", ""I wish you didn't have to go.""]",Me too. It's gonna be so quiet here.
+179,neutral,3,"[""Is this the new menu?"", ""Yeah, they changed it last week."", ""Do they still have the omelet?""]",Check the back.
+180,neutral,3,"[""How much do I owe you for the tickets?"", ""Forty, with the fee."", ""Can I pay you Friday?""]","Sure, Friday's fine."
+181,neutral,3,"[""Did you hear about the meeting?"", ""Which meeting?"", ""Building meeting. Tuesday night, in the lobby.""]",What's it about?
+182,surprise,3,"[""I ran into Kate's husband at the gym."", ""Kate's married?"", ""Yeah, for like six years.""]",Six years?! She never said a word!
+183,joy,1,"[""Grandma's here! She just pulled up!""]","Grandma! Oh, I missed you so much!"
+184,joy,3,"[""What's all this?"", ""Happy anniversary."", ""You cooked? You never cook!""]","Ha! I wanted tonight to be special. Happy anniversary, sweetie."
+185,surprise,2,"[""Mr. Fisher next door is only forty-five."", ""Mr. Fisher with the cane?""]",Forty-five? He looks like my grandfather!
+186,neutral,1,"[""Where did you park?""]",Around the corner.
+187,surprise,2,"[""You should look at the mail."", ""Why? What's in it?""]",Whoa! Is this a check? From the IRS?
+188,neutral,1,"[""Have you met the new guy at work?""]",Not yet. What department is he in?
+189,anger,3,"[""Did you take my laptop to class?"", ""I needed it for a presentation."", ""Okay, so, there's a small crack.""]",A crack? I've had it two weeks!
+190,neutral,3,"[""What's the soup today?"", ""Chicken noodle and split pea."", ""Is the split pea any good?""]",It's okay. Most people get the chicken.
+191,anger,0,[],Don't touch my stuff! I mean it!
+192,neutral,3,"[""I'm gonna call my brother."", ""Is he still in Denver?"", ""He moved to Phoenix last year.""]","Oh, I didn't know that."
+193,neutral,3,"[""What time does your shift end?"", ""Eleven."", ""Want me to pick you up?""]","Sure, if you're up."
+194,joy,3,"[""Did you hear? The Knicks won!"", ""In overtime?"", ""By one point, at the buzzer!""]",Woo! Yes!
+195,surprise,3,"[""So, the guy who sold me the couch?"", ""Yeah?"", ""He's the new pastor at my mom's church.""]",The couch guy? No!
+196,fear,0,[],"Uh, guys? I think something's in the wall. Something big."
+197,fear,3,"[""The pilot just said we're turning back."", ""Why?"", ""Some kind of problem with the engine.""]","Okay, I'm fine. I'm totally fine. Is anyone else not breathing?"
+198,neutral,3,"[""Do you want to rent a car or take the train?"", ""Which is cheaper?"", ""Probably the train.""]",Train it is.
+199,neutral,3,"[""Hey, the landlord left a note."", ""What's it say?"", ""They're painting the hallway on Monday.""]",Should we move the shoe rack?
+200,disgust,3,"[""I found half a sandwich behind the couch."", ""How long has that been there?"", ""Since the Super Bowl, I think. I took a bite to check.""]","Ew. Ew, ew, ew. Get that away from me."
+201,joy,3,"[""Well? What did the landlord say?"", ""He said we can keep the cat."", ""Wait, really? Even after the curtains?""]",Even after the curtains! Mr. Whiskers stays!
+202,neutral,3,"[""Did anybody see my keys?"", ""Check the bowl by the door."", ""I already checked the bowl.""]",Try your coat.
+203,anger,3,"[""Okay, who finished the milk?"", ""Not me."", ""I might've used a little for my cereal.""]","A little? The carton's empty, Howie!"
+204,neutral,1,"[""What time's the movie?""]","Seven-fifteen, I think."
+205,anger,3,"[""You told my mother I was unemployed?"", ""Well, you are unemployed."", ""I'm between jobs! There's a difference!""]",Don't you roll your eyes at me!
+206,neutral,3,"[""The guy from the furniture store called."", ""Okay, what'd he say?"", ""They can deliver the couch on Thursday.""]",Morning or afternoon?
+207,neutral,0,[],"Hey, is this seat taken?"
+208,neutral,3,"[""I'm thinking about taking a pottery class."", ""Since when are you into pottery?"", ""Since my therapist said I need a hobby.""]",Okay. Where's the class?
+209,neutral,3,"[""Hey, have you guys seen Marty?"", ""He went to get bagels."", ""Like, an hour ago.""]",He said he was stopping at the bank too.
+210,neutral,3,"[""Can you hand me that?"", ""This?"", ""No, the blue one.""]",Here.
+211,neutral,3,"[""The wedding's in Connecticut, right?"", ""Do we need to rent a car?"", ""Probably, it's like two hours away.""]",I can ask my dad if we can borrow his.
+212,neutral,3,"[""Um, excuse me, do you work here?"", ""Yeah, can I help you?"", ""I'm looking for the cookbooks.""]","Second floor, next to travel."
+213,surprise,3,"[""Okay, I have news."", ""Uh-oh."", ""I quit my job today.""]",You what?!
+214,surprise,3,"[""Guess who I ran into at the laundromat."", ""Who?"", ""Your ex-wife. Pushing a stroller.""]",A stroller? Since when does Linda have a baby?
+215,disgust,2,"[""Want some? It's my uncle's homemade sardine pudding."", ""Sardine... pudding?""]","Oh, no. No. The smell alone is making me gag."
+216,surprise,3,"[""How was the blind date?"", ""You remember Todd, the guy who threw up on me at prom?"", ""Oh God, yeah.""]",Wait. Todd?!
+217,sadness,0,[],"I just thought, for once, he'd actually show up."
+218,neutral,3,"[""I need to borrow a tie for tomorrow."", ""What's tomorrow?"", ""Job interview at the bank.""]","Take the gray one, it goes with everything."
+219,neutral,3,"[""Did you call the plumber?"", ""Yeah, he's coming at four."", ""Will somebody be home?""]",I'll be here.
+220,neutral,3,"[""What's this?"", ""It's a list of names for the baby."", ""Already?""]","We've got six months, but Jen likes to plan ahead."
+221,fear,3,"[""Okay, we're about to take off."", ""Uh-huh."", ""You okay? You're kinda squeezing my hand.""]",Is that noise normal? Th-that grinding noise? Tell me that's normal.
+222,disgust,3,"[""Did you hear about Brad?"", ""No, what?"", ""He broke up with Tina by text. On her birthday.""]",On her birthday? Ugh. What a slimeball.
+223,neutral,3,"[""How much do I owe you for the pizza?"", ""Uh, it was eighteen total."", ""So nine each?""]","Yeah, nine's fine."
+224,surprise,3,"[""Hey, I met your boss today."", ""My boss? Where?"", ""He just moved in next door to me.""]",Mr. Hadley lives in your building?
+225,neutral,3,"[""Are we still doing brunch Sunday?"", ""I think so. Where?"", ""That place on Bleecker.""]","Okay, I'll make a reservation for eleven."
+226,neutral,1,"[""Is this your jacket?""]",That's Dan's.
+227,joy,0,[],"Oh my God, you guys, I got the apartment!"
+228,anger,3,"[""Hey, I borrowed your car this morning."", ""You what?"", ""Relax, I filled it up. Mostly.""]","Mostly? You don't just take my car, Lenny!"
+229,neutral,3,"[""What's the plan for Thanksgiving?"", ""My parents want everybody at their place."", ""Everybody, everybody?""]","Yeah, aunts and cousins too."
+230,neutral,3,"[""Have you read this?"", ""No, what is it?"", ""The new building rules.""]",Anything important?
+231,neutral,3,"[""Where do you want this lamp?"", ""Uh, by the window."", ""This window?""]",The other one.
+232,neutral,3,"[""Okay, I'm going to the store."", ""Can you get eggs?"", ""Sure. Anything else?""]",Maybe some bread and dish soap.
+233,joy,3,"[""I've been working on something."", ""Okay, what is it?"", ""I wrote you a song for your birthday.""]","Aww! Play it, play it!"
+234,surprise,3,"[""My test results came back."", ""And?"", ""I'm allergic to cats.""]",Really? But you've had cats your whole life!
+235,neutral,0,[],"So, uh, what time do you guys close?"
+236,anger,3,"[""Why is there a purple stain on my couch?"", ""Okay, don't freak out."", ""It's grape juice. Tyler spilled it.""]",I said no food in the living room! One rule! I had one rule!
+237,neutral,3,"[""Hi, I'm here to see Dr. Klein."", ""Do you have an appointment?"", ""Yes, at two.""]","Okay, have a seat. He'll be right with you."
+238,joy,1,"[""I got us tickets to the Knicks game.""]",Ah! You're the best! Come here!
+239,fear,0,[],Did you hear that? Someone's in the hallway.
+240,neutral,3,"[""I need to return this sweater."", ""Do you have the receipt?"", ""Somewhere, I think.""]",Without one we can only do store credit.
+241,joy,3,"[""How'd the audition go?"", ""Well, they asked me to read twice."", ""Twice? Is that good?""]",It's great! Nobody gets asked to read twice!
+242,joy,1,"[""Here, I made you breakfast.""]","Aww, pancakes!"
+243,neutral,1,"[""When's your flight?""]","Tuesday, at six a.m."
+244,neutral,3,"[""Who's bringing the chairs?"", ""Lou said he would."", ""Lou with the truck?""]","Yeah, that Lou."
+245,surprise,3,"[""I was at the coffee house, right?"", ""Okay."", ""And I see my mom. On a date. With my old gym teacher.""]",With Coach Ryan?!
+246,joy,3,"[""The shelter called."", ""What'd they say?"", ""They approved us. We can pick him up Saturday.""]",Yes! Yes! He's coming home!
+247,joy,3,"[""Okay, close your eyes."", ""Why?"", ""Just close them. Okay... open.""]",You fixed the radiator! We have heat!
+248,joy,1,"[""Guess who just paid off her student loans.""]","Look at you! That's fantastic, honey!"
+249,sadness,3,"[""Did you talk to Laura?"", ""Yeah."", ""And?""]",She's moving to Seattle. For good.
+250,neutral,3,"[""What's this guy do?"", ""He's an architect."", ""Like, buildings?""]",Mostly libraries.
+251,fear,3,"[""Your parents are coming tonight?"", ""Yep. At eight."", ""And they still don't know about the tattoo?""]","No. And they can't find out. Oh God, what if my sleeve rides up?"
+252,neutral,3,"[""Hey, do you have a pen?"", ""Um, I've got a pencil."", ""That works.""]","It's kinda dull, though."
+253,joy,3,"[""Okay, this is the last box."", ""That's it? We're done?"", ""We're done. We officially live here.""]","Our first apartment! Ahh, I love it!"
+254,anger,1,"[""I told the guys you'd host poker night.""]","Without asking me? This is my apartment, Rick!"
+255,neutral,3,"[""Hi, I'm calling about the room for rent."", ""Oh, sure. It's still available."", ""Is it furnished?""]",Just a bed and a dresser.
+256,neutral,0,[],I'm gonna grab a muffin. Anybody want anything?
+257,neutral,3,"[""Did you decide about the job?"", ""Not yet."", ""When do they need an answer?""]",By Friday.
+258,joy,3,"[""The doctor said it's twins."", ""Twins?"", ""Twins. Two of them.""]","Oh, that's wonderful! Come here!"
+259,surprise,3,"[""I sold my comic book collection."", ""How much did you get?"", ""Eleven thousand dollars.""]",Eleven thousand?!
+260,sadness,3,"[""Hey, did you get the part?"", ""They called this morning."", ""Well?""]",They went with someone taller. Again.
+261,anger,3,"[""You read my diary?"", ""It was open on the table!"", ""So that makes it okay?""]",You had no right!
+262,neutral,3,"[""Can you watch Max this weekend?"", ""Your dog Max?"", ""Yeah, I've got a conference in Boston.""]","Sure, what does he eat?"
+263,neutral,0,[],Did the mail come yet?
+264,neutral,3,"[""I think we should repaint the kitchen."", ""What color?"", ""Maybe a light yellow.""]",We'd have to ask the landlord first.
+265,neutral,3,"[""How do you know the bride?"", ""We went to college together."", ""Oh, NYU?""]","No, Rutgers."
+266,joy,1,"[""Your grandma knitted this for you.""]","Oh, it's so soft!"
+267,neutral,3,"[""Hey, is Sam around?"", ""He's in the shower."", ""Can you tell him I stopped by?""]","Sure, will do."
+268,joy,3,"[""I talked to my boss today."", ""About the raise?"", ""Uh-huh.""]",And he said yes! Drinks are on me tonight!
+269,neutral,3,"[""How does this thing work?"", ""Just press the green button."", ""This one?""]","Yeah, then wait for the beep."
+270,neutral,3,"[""Are you coming to the reunion?"", ""When is it?"", ""Second weekend in June.""]",I'll have to check my schedule.
+271,neutral,3,"[""You're Nick's brother?"", ""Yeah, his younger brother."", ""I didn't know he had a brother.""]",We don't see each other much. I live in Chicago.
+272,neutral,3,"[""What are you reading?"", ""Just the paper."", ""Anything good?""]",There's a piece on the new subway line.
+273,neutral,3,"[""Okay, who ordered the decaf?"", ""That's mine."", ""And the cappuccino?""]","Uh, that's for my friend, she's in the bathroom."
+274,neutral,3,"[""You're a nurse?"", ""Pediatric nurse, yeah."", ""At which hospital?""]",Mount Sinai. Mostly night shifts.
+275,surprise,3,"[""I told my sister about the engagement."", ""How'd she take it?"", ""She said she's engaged too. To my ex.""]",To Wade?!
+276,joy,0,[],Ha! I finally beat you! Three years and I finally beat you!
+277,neutral,3,"[""Where's the party?"", ""Priya's loft, in Soho."", ""Should I bring something?""]",Maybe a bottle of wine.
+278,sadness,3,"[""Where's your grandpa's watch?"", ""I had to sell it."", ""What? Why?""]","Rent was due, and I didn't have anything else."
+279,neutral,2,"[""Hey, the cable guy's here."", ""Already? He said noon.""]","Well, it's eleven-thirty."
+280,neutral,3,"[""Which one's your apartment?"", ""Fourth floor, on the left."", ""There's no elevator?""]","No, just the stairs."
+281,neutral,1,"[""Do you want ice in that?""]",No thanks.
+282,neutral,3,"[""How was the drive?"", ""Long. There was traffic on the bridge."", ""Did you stop to eat?""]",We grabbed something in New Jersey.
+283,neutral,1,"[""Who's that guy talking to Nadia?""]",Her cousin.
+284,anger,3,"[""Hey, sorry I'm late."", ""It's been two hours."", ""I know, the game went into overtime.""]","Oh, the game! Well, as long as the game was good!"
+285,surprise,3,"[""I met this woman at the bus stop."", ""Okay."", ""And we're getting married next month.""]",Next month?! You just met her!
+286,sadness,1,"[""So you're not coming home for Christmas?""]","I can't afford the flight this year. I'm sorry, Mom."
+287,neutral,3,"[""Can I borrow your blender?"", ""Sure, what for?"", ""I'm making smoothies.""]",It's in the cabinet above the sink.
+288,sadness,3,"[""Hey, where's Biscuit?"", ""Honey, sit down for a sec."", ""Why? What happened?""]",The vet said he was just too old.
+289,neutral,3,"[""What do you do, exactly?"", ""I work in insurance."", ""Like, car insurance?""]",Mostly home and life.
+290,anger,1,"[""I ate the leftover lasagna, hope that's okay.""]",I was saving that!
+291,surprise,3,"[""I have to tell you something."", ""Okay."", ""I'm not actually from Vermont. I'm from Canada.""]",You're Canadian?
+292,neutral,3,"[""Is the store open on Sundays?"", ""Only till five."", ""Does it have parking?""]",There's a lot around back.
+293,surprise,3,"[""Did you see the ring Trevor got her?"", ""No, how big?"", ""Like, three carats.""]",Three carats? On a teacher's salary?
+294,anger,3,"[""I may have told Dana you were single."", ""I'm not single."", ""Well, she doesn't know that.""]",Why would you do that? Now I gotta deal with her all night!
+295,neutral,2,"[""Is this the line for tickets?"", ""I think so.""]",How long have you been waiting?
+296,joy,3,"[""Mom, Dad, I have an announcement."", ""Okay, sweetie, what is it?"", ""I got into law school. Georgetown!""]","Oh, honey! We're so proud of you!"
+297,neutral,3,"[""What's the deal with your roommate?"", ""What do you mean?"", ""Does he work?""]",He bartends.
+298,disgust,1,"[""I haven't washed this shirt since the concert.""]","That was in March! Ugh, get away from me."
+299,joy,1,"[""I signed us up for salsa lessons!""]","Ooh, I love salsa!"
+300,anger,3,"[""Why is my phone in the toilet?"", ""Okay, so..."", ""Tommy was playing with it.""]",And you let him?!
+301,neutral,3,"[""Where'd you two meet?"", ""At a friend's wedding."", ""Oh, whose?""]",My college roommate's.
+302,neutral,3,"[""Do you have this in a medium?"", ""Let me check."", ""Thanks.""]","We have it in blue, but not in black."
+303,neutral,3,"[""Hey, what's on TV?"", ""Some cooking show."", ""Is the game on?""]",Not till eight.
+304,joy,1,"[""Surprise! Happy birthday!""]","Aww, you guys!"
+305,sadness,2,"[""Hey, are you okay?"", ""You've been quiet all night.""]",My dad sold the house I grew up in. He didn't even tell me.
+306,neutral,2,"[""Where are you going?"", ""To the laundromat.""]",Can you take my towels too?
+307,surprise,2,"[""Hey, who's the guy at the door?"", ""He says he's your brother.""]",My brother? I don't have a brother!
+308,neutral,3,"[""Do you know where the post office is?"", ""Uh, on Fifth."", ""Fifth and what?""]","Fifth and Twenty-Third, I think."
+309,neutral,0,[],"Okay, I'll call you after the meeting."
+310,neutral,0,[],Hey. Anybody seen the remote?
+311,anger,3,"[""You canceled our dinner reservation?"", ""I thought we could just stay in."", ""We booked that place two months ago!""]","Two months, Glen! You know how hard it was to get that table?"
+312,disgust,0,[],Ew! Somebody left a toenail on the coffee table!
+313,joy,3,"[""Hey, guess what came in the mail?"", ""What?"", ""Our wedding pictures!""]","Ooh! Gimme, gimme!"
+314,neutral,1,"[""Where do you want to sit?""]",Anywhere's fine.
+315,neutral,2,"[""Hi, table for two?"", ""Actually, we're waiting for one more.""]","Okay, I'll seat you when they get here."
+316,anger,3,"[""Is that my sweater?"", ""Okay, I can explain."", ""You said you'd never borrow my stuff again!""]",And you stretched it out! Look at the neck! It's ruined!
+317,neutral,3,"[""How long have you lived here?"", ""About three years."", ""Do you like the neighborhood?""]",It's fine. Kind of noisy on weekends.
+318,surprise,3,"[""Brian proposed last night."", ""To you?"", ""No. To my sister.""]",Your sister?! I thought he was dating you!
+319,neutral,3,"[""Are you done with the paper?"", ""Almost, just the crossword."", ""Can I have the sports section?""]",It's under the couch cushion.
+320,joy,2,"[""Okay, I got us a present."", ""What is it?""]",Two tickets to Paris! We're going to Paris!
+321,neutral,3,"[""I called the airline."", ""What'd they tell you?"", ""They said the bag's in Denver.""]","Okay, so when does it get here?"
+322,sadness,3,"[""You're quiet tonight."", ""I ran into Derek today."", ""Oh. How was that?""]",He's engaged. He didn't even recognize me at first.
+323,neutral,3,"[""I'm thinking about getting bangs."", ""Really?"", ""Yeah, just something different.""]",Who cuts your hair?
+324,neutral,3,"[""Did you pay the electric bill?"", ""Last week."", ""And the phone?""]",Tomorrow.
+325,neutral,3,"[""How many people are coming?"", ""Like twelve, maybe fifteen."", ""We only have eight chairs.""]",Some people can sit on the floor.
+326,anger,3,"[""You told everybody I failed my driving test?"", ""I only told Karen."", ""Karen told the whole office!""]","Oh, great. Thanks, Jim. Now I'm the office joke!"
+327,joy,3,"[""Hey, there's a message for you."", ""From who?"", ""Some guy named Kyle. He wants to go out Friday.""]","Kyle called? Yes! Yes, yes, yes!"
+328,anger,3,"[""Hey, why's the door unlocked?"", ""I must've forgotten to lock it."", ""Again?""]",This is New York! You lock the door!
+329,joy,3,"[""I passed the bar."", ""What?"", ""I'm a lawyer. A real one.""]","That's amazing! Get your coat, we're celebrating!"
+330,neutral,3,"[""Can you give me a ride to the airport?"", ""When?"", ""Saturday morning.""]",What time?
+331,surprise,3,"[""Have you seen Jake lately?"", ""No, why?"", ""He shaved his head.""]",He shaved it? All of it?
+332,neutral,3,"[""What's that smell?"", ""I'm making soup."", ""What kind?""]",Chicken and rice.
+333,joy,3,"[""The bakery called."", ""Yeah? About what?"", ""They want to sell my cookies. In all three stores.""]","Your cookies? Oh, sweetie, this is huge!"
+334,neutral,3,"[""What's your sister like?"", ""She's okay."", ""Older or younger?""]",Two years older.
+335,joy,0,[],Look at this view! We can see the whole park from here!
+336,surprise,3,"[""I'm moving out."", ""To where?"", ""Tokyo. Next Tuesday.""]",Tokyo? Japan Tokyo?
+337,neutral,3,"[""Is the laundry room open?"", ""Yeah, till ten."", ""Do the machines take quarters?""]","Quarters, or a card from the super."
+338,surprise,3,"[""You know the old guy upstairs?"", ""Mr. Feldman?"", ""He's ninety-two and he just got married.""]",What? To who?
+339,surprise,2,"[""Hey, I'm home!"", ""We're in here!""]",Whoa! Who painted the living room pink?
+340,sadness,3,"[""How was the visit with your grandma?"", ""Hard."", ""What happened?""]",She didn't know who I was. She kept calling me by my mom's name.
+341,joy,0,[],I did it! I ran the whole marathon!
+342,neutral,3,"[""Uh, what do you want to watch?"", ""I don't care."", ""Comedy or action?""]","Comedy, I guess."
+343,neutral,3,"[""Did Jen call?"", ""Yeah, about an hour ago."", ""Did she leave a number?""]",On the fridge.
+344,neutral,3,"[""I need to get a gift for my boss."", ""What does she like?"", ""Gardening, I think.""]","Maybe some gloves, or a nice pot?"
+345,neutral,3,"[""Where are you guys headed?"", ""The museum."", ""Which one?""]",Natural History.
+346,neutral,1,"[""How was your weekend?""]","Pretty quiet. Did some laundry, watched a movie."
+347,neutral,3,"[""Carl, what brings you to New York?"", ""Work, mostly."", ""What kind of work?""]","I sell restaurant equipment. Ovens, fryers, that kind of thing."
+348,neutral,1,"[""You want the window or the aisle?""]","Aisle, please."
+349,sadness,3,"[""You wanna come to the party?"", ""I don't think so."", ""Why not? Everybody's going.""]",Everybody's going with somebody.
+350,disgust,3,"[""My landlord came by today."", ""Yeah?"", ""He said if I'm short on rent, we could work something out. And then he winked.""]","Oh, gross! That guy is such a pig!"
+351,surprise,3,"[""I took a pregnancy test."", ""Okay..."", ""It's positive.""]","Positive? Like, positive positive?"
+352,neutral,3,"[""Where do you keep the forks?"", ""Second drawer."", ""Left of the stove?""]","No, right of it."
+353,neutral,3,"[""Are you taking the train or driving?"", ""Train, probably."", ""From Penn Station?""]",Grand Central. It's closer to my office.
+354,joy,3,"[""How was the first day?"", ""Well, the kids drew me a picture."", ""Aww.""]",And my boss said I'm a natural! I love this job!
+355,disgust,3,"[""What's in this jar?"", ""My cousin's tooth collection."", ""Teeth? Human teeth?""]",That's revolting. Why is it in the kitchen?
+356,joy,2,"[""There's a letter for you. From the magazine."", ""Open it! Open it!""]",They're publishing my article! I'm gonna be in print!
+357,sadness,3,"[""Did you call him?"", ""Yeah."", ""What did he say?""]",He said he needs space.
+358,neutral,3,"[""You're new in the building?"", ""Yeah, I moved in Tuesday."", ""Which apartment?""]","Five-B, across from the stairs."
+359,anger,3,"[""Did you tell Maria I said she was boring?"", ""I might've mentioned it."", ""You might've?""]",That was private! What is wrong with you?
+360,neutral,3,"[""Are we taking the subway?"", ""It's faster than a cab."", ""Which line?""]",Take the F.
+361,sadness,3,"[""The restaurant's closing."", ""What? Your restaurant?"", ""Oh, honey. What happened?""]","We couldn't make the rent. Eight years, and it's just... over."
+362,surprise,2,"[""Did you see the paper?"", ""The lottery winner's from our block.""]",Our block? Who?!
+363,anger,3,"[""Your brother blocked my car in again."", ""Oh, sorry."", ""Can you get him to move it?""]",That's the third time this week! I'm calling a tow truck!
+364,neutral,3,"[""What are you making?"", ""Lasagna."", ""From scratch?""]",Grandma's recipe.
+365,neutral,0,[],The super said he'd fix the sink tomorrow.
+366,joy,3,"[""Did you get the results?"", ""Yeah, I got them."", ""And? Tell me!""]",It's benign! It's totally benign!
+367,disgust,3,"[""Who drank out of the carton?"", ""Me, why?"", ""It expired two weeks ago.""]","That's why it was chunky?! Ugh, I'm gonna be sick."
+368,joy,3,"[""We sold the screenplay."", ""Shut up."", ""Paramount. Six figures.""]",Ahh! We're gonna be famous! Hug me!
+369,fear,3,"[""Okay, it's your turn to jump."", ""Uh, how high is this bridge again?"", ""Just a hundred and fifty feet.""]","No, no, no. I-I can't. I can't do this."
+370,anger,3,"[""Where's my report?"", ""Oh, that stack of paper? I recycled it."", ""You recycled it?""]","That was a month of work, Marcus! A whole month!"
+371,anger,3,"[""Hey, uh, I can't make it tonight."", ""You're kidding."", ""Something came up at work.""]",Something always comes up at work! This is the fourth time!
+372,neutral,3,"[""Which one is your car?"", ""The green one."", ""The station wagon?""]","No, the little one behind it."
+373,neutral,3,"[""Do you know if the bank's open?"", ""Till four on Saturdays."", ""What time is it now?""]",Quarter past three.
+374,neutral,3,"[""What are you going to wear?"", ""Probably my black dress."", ""The long one?""]",The short one with the straps.
+375,neutral,3,"[""Who's playing tonight?"", ""Some jazz trio."", ""Any good?""]","No idea, never heard of them."
+376,surprise,3,"[""Hey, isn't that your car?"", ""Where?"", ""On the back of that tow truck.""]",What? Since when is this a tow zone?
+377,sadness,2,"[""You look tired."", ""Is everything okay?""]","I got laid off. Twelve years, and they gave me a box and a handshake."
+378,neutral,3,"[""Are you going to the office party?"", ""I have to, it's mandatory."", ""Is it at the office?""]","No, at some restaurant in Midtown."
+379,neutral,0,[],"I'll take a small coffee and a bagel, please."
+380,neutral,3,"[""How far is the hotel?"", ""About ten minutes."", ""Walking?""]","No, by cab."
+381,surprise,3,"[""You know Megan from work?"", ""Yeah?"", ""She's my half-sister. We just found out.""]",Your half-sister? How did you find out?
+382,joy,3,"[""We found a place for the wedding."", ""Where?"", ""The botanical garden. They had a cancellation.""]","Oh, it's gonna be so beautiful!"
+383,surprise,1,"[""I cut my hair myself.""]",You did that?
+384,sadness,0,[],Nobody even remembered my birthday this year.
+385,neutral,0,[],We're out of paper towels again.
+386,anger,3,"[""Why is your stuff in my closet?"", ""I ran out of room."", ""So you just took mine?""]",Out! All of it!
+387,neutral,3,"[""What's your last name?"", ""Kowalski."", ""Polish?""]",Dad's side.
+388,anger,3,"[""You sold my bike?"", ""You never used it!"", ""That's not the point!""]","My dad gave me that bike, you idiot! Get it back!"
+389,fear,3,"[""The boss wants to see you."", ""Me? Why?"", ""Didn't say. He just said now.""]",Oh God. Am I getting fired?
+390,surprise,3,"[""Hey, look who's here!"", ""Oh my God."", ""Hi, everybody.""]",Aunt Rosa? I thought you were in Florida!
+391,anger,3,"[""You invited my ex-boyfriend to my party?"", ""I thought you guys were friends now."", ""Friends? He cheated on me!""]",And you knew that! You were there when I found out!
+392,sadness,3,"[""Are you guys coming to the lake this year?"", ""I don't think so."", ""Why not?""]",It just won't feel the same without Grandpa there.
+393,surprise,3,"[""I was cleaning out my attic."", ""Okay."", ""And I found a painting. Apparently it's worth fifty grand.""]",Get out. Your attic? The one with the raccoons?
+394,neutral,3,"[""Can you recommend a dry cleaner?"", ""There's one on Seventy-Second."", ""Are they expensive?""]",Not really.
+395,joy,0,[],"Look, look, he's walking! The baby's walking!"
+396,surprise,3,"[""I've got good news and weird news."", ""Okay, the weird news."", ""I'm the new manager at the coffee house.""]",You? The manager? You don't even drink coffee!
+397,neutral,0,[],"Hi, I'm here for the four o'clock appointment."
+398,disgust,3,"[""My date brought his mom to dinner."", ""Okay, that's a little weird."", ""And she cut his steak for him.""]",She cut his steak? Ew. That's just creepy.
+399,neutral,3,"[""Who's coming tonight?"", ""Just the usual group."", ""Is Ted bringing his girlfriend?""]",I think so.
+400,neutral,3,"[""The landlord's coming by Thursday."", ""For what?"", ""Something about the smoke detectors. He has to check every unit.""]",What time Thursday?
+401,neutral,3,"[""Did anybody grab the mail?"", ""Uh, I think Dana did."", ""It's on the counter, under the pizza box.""]",Anything from the bank?
+402,neutral,3,"[""I'm gonna take the subway."", ""At this hour?"", ""It's faster than a cab on a Friday night, trust me.""]","Take the six, then."
+403,neutral,3,"[""How was the dentist?"", ""Fine. He says I grind my teeth."", ""At night?""]","Every night, apparently."
+404,neutral,3,"[""Who's bringing the chairs?"", ""Marcus has some folding ones in his van."", ""How many?""]","Six, I think."
+405,sadness,3,"[""Hey, did you hear back from the gallery?"", ""Yeah. This morning."", ""And?""]",They passed. 'Not quite there yet.'
+406,neutral,3,"[""Window or aisle?"", ""Doesn't matter to me."", ""I'll take the aisle, I get up a lot.""]",Fine by me.
+407,surprise,3,"[""I told my boss I'm leaving."", ""Leaving the company?"", ""Leaving the country. I'm moving to Lisbon.""]",Lisbon?!
+408,joy,3,"[""Okay, close your eyes."", ""Why? What did you do?"", ""Just close them! ...Okay. Open.""]",You fixed my bike!
+409,anger,3,"[""Did you use my shampoo again?"", ""Just a little."", ""Kevin, the bottle is empty.""]",Buy your own stuff! I mean it this time!
+410,surprise,3,"[""I ran into your ex at the laundromat."", ""Which one?"", ""Greg. He's engaged.""]",Greg?! To who?
+411,neutral,3,"[""Do we need anything else from the store?"", ""Milk, eggs... uh, paper towels."", ""The good kind or the cheap kind?""]",Whatever's on sale.
+412,anger,3,"[""Sorry I'm late, the train got stuck."", ""For two hours?"", ""Well, then I had to stop home and change.""]","We waited at that restaurant all night! They gave our table away, and I ate breadsticks alone like a loser!"
+413,neutral,0,[],"Hey, does anybody know where the extension cord is?"
+414,surprise,1,"[""Oh, by the way, I sold the couch.""]",Our couch?!
+415,neutral,3,"[""Is this the line for the bathroom?"", ""Yeah, I've been here like ten minutes."", ""Is there another one upstairs?""]",Employees only.
+416,neutral,1,"[""When does your sister's flight get in?""]",Around seven.
+417,neutral,3,"[""What are you guys doing for Thanksgiving?"", ""Probably going to my aunt's in Jersey."", ""The whole weekend?""]",Just Thursday. We drive back that night.
+418,disgust,3,"[""Whose sandwich is this in the fridge?"", ""Oh, that's mine. From last week."", ""Last week? It's turning blue!""]",Ew! It's on the butter!
+419,neutral,3,"[""Do you know how to change a tire?"", ""Kind of. I've watched my dad do it."", ""Well, we've got a flat.""]",Is there a jack?
+420,surprise,3,"[""I've been taking tap lessons."", ""Since when?"", ""Six months. I have a recital Saturday.""]",A recital? You?
+421,neutral,1,"[""Can you pass me the salt?""]",Here you go.
+422,joy,1,"[""I got us tickets for the Knicks game. Courtside.""]","Oh, man, I love you!"
+423,disgust,3,"[""My new roommate clips his toenails at the kitchen table."", ""No."", ""Right next to the fruit bowl.""]","Oh, that's so gross."
+424,surprise,3,"[""Guess who's doing the weather on Channel 4 now?"", ""Who?"", ""Tommy Brennan. From high school.""]",Tommy Brennan? The kid who ate paste?
+425,joy,3,"[""How'd the interview go?"", ""Well... they asked me to come back Monday."", ""For a second interview?""]","No, to start! I got the job!"
+426,neutral,0,[],I'm going down to the laundry room. Does anybody need anything washed? I've got room for one more load.
+427,joy,2,"[""Wait, you made this cake yourself?"", ""From scratch. Is it okay?""]",Okay? It's amazing!
+428,joy,3,"[""Hey, look who's here!"", ""Surprise! I got an earlier flight."", ""Grandma! You said you weren't coming till Tuesday!""]","Oh, sweetie, I couldn't wait! Come here, let me look at you, you got so tall!"
+429,neutral,0,[],The super said the hot water should be back by noon.
+430,neutral,3,"[""Which one is your building?"", ""The brown one, next to the dry cleaner."", ""With the green awning?""]",Across the street.
+431,neutral,3,"[""What are you reading?"", ""A biography of Lincoln."", ""Any good?""]",It's okay.
+432,anger,3,"[""I may have told Lisa about your surgery."", ""You told Lisa?"", ""It just came up!""]",How does that 'just come up'?!
+433,neutral,3,"[""What do I wear to this thing?"", ""It's casual. Jeans are fine."", ""Is it inside or outside?""]","Outside, on the roof. Bring a jacket."
+434,neutral,3,"[""Are you using the car this weekend?"", ""Just Saturday morning."", ""Can I take it Sunday?""]","Sure, go ahead."
+435,neutral,0,[],"Hi, um, I have a reservation. Kaplan, party of two."
+436,joy,3,"[""Okay, final question, for the trip to Hawaii..."", ""Come on, come on..."", ""What is the capital of Australia?""]",Canberra! It's Canberra! We're going to Hawaii!
+437,joy,2,"[""Did you talk to the landlord about the dog?"", ""What did he say?""]",He said yes! We get to keep him!
+438,surprise,1,"[""Your brother just called. He's downstairs.""]",He's here? Now?
+439,sadness,3,"[""You okay? You've been quiet all day."", ""My grandpa's selling the farm."", ""The one you went to every summer?""]","Yeah. I'm never gonna see it again, you know?"
+440,neutral,3,"[""Excuse me, is this seat taken?"", ""No, go ahead."", ""Thanks. Are you waiting for the 3:15?""]",Yep. Always late.
+441,anger,3,"[""Why is my phone bill three hundred dollars?"", ""Oh. That might've been me."", ""Might have been?""]",You called Australia from my phone! For four hours!
+442,joy,3,"[""The band's playing the coffee house tonight."", ""Are you finally doing the new song?"", ""Only if you come.""]",I'll be right up front!
+443,neutral,3,"[""What time does the store close?"", ""Nine on weekdays, I think."", ""And today's Wednesday, right?""]","Thursday, actually."
+444,neutral,3,"[""Have you ever been to Boston?"", ""Once, for a conference."", ""What'd you think?""]","Honestly, I mostly saw the hotel."
+445,neutral,3,"[""The plumber says it's the pipe under the sink."", ""Can he fix it today?"", ""He has to order a part.""]",Okay. We'll use the bathroom sink till then.
+446,joy,3,"[""And the winner of this year's chili cook-off is..."", ""Please be me, please be me..."", ""...Hank Delgado!""]",Yes! Chili king!
+447,sadness,3,"[""Are you coming to Danny's birthday party?"", ""I wasn't invited."", ""What? I'm sure it's a mistake.""]","No, I asked him. He said it's just for close friends, and I guess that's not me anymore."
+448,neutral,3,"[""Where should I put these boxes?"", ""What's in them?"", ""Mostly books, and some old records.""]",By the closet.
+449,neutral,3,"[""Did you call the cable company?"", ""I was on hold for forty minutes."", ""And they said?""]",Someone's coming between eight and noon.
+450,neutral,3,"[""What do you do, exactly?"", ""I'm in insurance. Claims."", ""Like car accidents?""]","Cars, mostly."
+451,joy,3,"[""Okay, everybody, I have an announcement."", ""Is this about the guy from the bakery?"", ""We're moving in together!""]","Oh, that's great! Come here!"
+452,surprise,2,"[""Phil's turning sixty on Friday."", ""Phil from accounting?""]",Sixty? I thought he was like forty-two!
+453,neutral,3,"[""You want to split an appetizer?"", ""Sure, what are you thinking?"", ""The calamari or the bruschetta.""]",Bruschetta. I'm not big on squid.
+454,disgust,1,"[""I found a hair in my soup, but I just picked it out and kept eating.""]","Oh, ew."
+455,anger,3,"[""Hey, so I borrowed your camera for the wedding."", ""Okay... where is it?"", ""There was a little incident with the punch bowl.""]",You broke it? That's a two-thousand-dollar camera!
+456,joy,2,"[""Welcome back! How was the honeymoon?"", ""Did you guys even leave the hotel?""]","Ha! Okay, it was perfect. Every single day was perfect."
+457,surprise,2,"[""Did you see Mrs. Feldman's new boyfriend?"", ""The guy with the motorcycle?""]",That's her boyfriend? She's eighty-one!
+458,neutral,3,"[""Is it supposed to rain tomorrow?"", ""Forty percent, I think."", ""Should I bring an umbrella?""]",I would.
+459,neutral,2,"[""Hey, can I borrow your stapler?"", ""Top drawer.""]",Thanks.
+460,joy,1,"[""The doctor says the cast can come off Friday.""]","Oh, finally!"
+461,disgust,3,"[""Wanna know what's in this hot dog?"", ""No."", ""Lips. And snouts. It says right here on the package.""]","Ugh, why would you read that? I'm gonna be sick."
+462,joy,1,"[""Mom, I made the varsity team!""]","Oh, sweetheart! I'm so proud of you!"
+463,neutral,3,"[""How long have you lived in this building?"", ""About six years."", ""Is the rent okay?""]","It went up last year, but it's fair."
+464,anger,3,"[""Your music was really loud last night."", ""Was it? Sorry."", ""Until three in the morning.""]","Some of us work, Trevor!"
+465,neutral,3,"[""I'm thinking of painting the bedroom."", ""What color?"", ""Maybe a light gray.""]",That would go with the curtains.
+466,joy,2,"[""Look what came in the mail today."", ""Is that... the letter from NYU?""]",I got in! I'm going to film school!
+467,neutral,3,"[""Do you know where the post office is?"", ""There's one on Twelfth."", ""Is it open Saturdays?""]",Till one.
+468,neutral,3,"[""So you're a teacher?"", ""Third grade."", ""Public school?""]","Yeah, in Brooklyn."
+469,neutral,3,"[""Who's that guy with Nora?"", ""Her cousin. He's visiting."", ""From where?""]",Minnesota.
+470,joy,2,"[""Are you gonna open it or what?"", ""Okay, okay...""]","A signed Julia Child cookbook! Oh, I love it!"
+471,sadness,3,"[""Did you get your stuff back from Paul's?"", ""He left it in a box by the door."", ""He didn't even come down?""]","Five years, and I get a box."
+472,neutral,3,"[""What did you think of the movie?"", ""It was fine."", ""Just fine?""]",The ending dragged a little.
+473,neutral,3,"[""Excuse me, do you work here?"", ""Yes, can I help you?"", ""I'm looking for picture frames.""]",Aisle nine.
+474,neutral,3,"[""Where did you two meet?"", ""At a friend's barbecue."", ""In the city?""]",Long Island.
+475,joy,2,"[""Guess what I found in my old jacket?"", ""What?""]",Fifty bucks! Dinner's on me!
+476,joy,3,"[""You remembered."", ""Of course I remembered, it's your birthday."", ""But nobody ever remembers.""]",This is the nicest thing anyone's done for me all year.
+477,joy,2,"[""The band got a gig in Atlantic City."", ""A paying one?""]","Real money! We're professionals now, baby!"
+478,surprise,0,[],"Wait, is that a raccoon in the elevator?"
+479,anger,0,[],Who keeps parking in my spot?!
+480,anger,3,"[""I sort of told your mom we'd host Christmas."", ""You told her what?"", ""She seemed really excited!""]",Our apartment is four hundred square feet! Where's everybody gonna sit?
+481,surprise,3,"[""Okay, I have a confession."", ""Uh-oh."", ""I've never actually seen the ocean.""]",Never? Seriously?
+482,anger,3,"[""Why is there a dog in my bathtub?"", ""Okay, I can explain."", ""It's my neighbor's. Just for the weekend.""]",You can't just bring a dog here!
+483,neutral,3,"[""Are you going to the reunion?"", ""Haven't decided."", ""When is it again?""]",The twentieth.
+484,neutral,3,"[""How do you take your coffee?"", ""Just milk."", ""Whole or skim?""]",Skim's fine.
+485,joy,3,"[""What did the vet say?"", ""Just something he ate."", ""So he's gonna be okay?""]",He's totally fine!
+486,anger,3,"[""I didn't get the promotion."", ""What? Who got it?"", ""Craig. The guy I trained.""]",I did his reports for a whole year! I taught him how to use the copier! This is garbage!
+487,joy,3,"[""Everybody grab a wheel."", ""Ooh, it's spinning!"", ""Just let the clay move through your hands.""]","Look, look! I made a bowl! Kind of!"
+488,joy,3,"[""I've got news."", ""Good news or bad news?"", ""My sister had the baby! A girl!""]","Aww, congratulations, Auntie! Let me see pictures!"
+489,neutral,3,"[""Did you finish the report?"", ""Almost. I just need the numbers from Janet."", ""She's out until Monday.""]",Then I'll send it Monday afternoon.
+490,disgust,3,"[""You have to try this. It's fermented shark."", ""What does it taste like?"", ""Kind of like... ammonia?""]",Get that away from me!
+491,neutral,2,"[""Is the meeting still at ten?"", ""They moved it to eleven.""]",Same room?
+492,neutral,3,"[""Where do you want the TV?"", ""Against that wall, I guess."", ""Facing the couch?""]","Yeah, but leave room for the bookshelf."
+493,neutral,3,"[""You're from Chicago?"", ""Born and raised."", ""Do you go back a lot?""]",Mostly holidays. My parents still live there.
+494,surprise,3,"[""I have to tell you something about Linda."", ""Okay..."", ""She's not really a dental hygienist.""]",What? Then where's she been going every day?
+495,sadness,0,[],"I just keep thinking, if I'd called him back, maybe things would be different."
+496,neutral,3,"[""Can I get a refill?"", ""Regular or decaf?"", ""Regular, please.""]",Sure. Anything else for you?
+497,fear,2,"[""Did you hear that?"", ""It's probably just the pipes.""]",Pipes don't walk! There's somebody in the hallway. Lock the door!
+498,neutral,0,[],I'll be at my mom's this weekend if anybody needs me.
+499,anger,1,"[""I might've accidentally deleted your thesis.""]","Are you kidding me?! Two years, Neil!"
+500,neutral,3,"[""Want me to save you a seat?"", ""How early are you getting there?"", ""Six thirty, maybe.""]",Okay. I'll be there by seven.
+501,neutral,3,"[""What's the plan for tomorrow?"", ""Breakfast at eight, then the museum."", ""Which museum?""]",Natural History. Then lunch in the park.
+502,anger,3,"[""You told the whole office I'm dating Steve?"", ""I thought it was public!"", ""Nobody knew! Not even Steve!""]","Thanks a lot, Megan. Really. Thanks a lot."
+503,neutral,3,"[""How much is the one-bedroom?"", ""Eighteen hundred a month."", ""Utilities included?""]",Heat and water.
+504,neutral,2,"[""Do you need a ride to the airport?"", ""My flight's at six a.m.""]",So we'd leave around four.
+505,surprise,3,"[""How was your blind date?"", ""Weird. He brought his mother."", ""On the date?""]","Wait, she actually sat at the table with you?"
+506,sadness,3,"[""Where's the big plant that used to be by the window?"", ""It died."", ""The one your grandmother gave you?""]",I forgot to water it while I was away. It was the last thing I had from her.
+507,anger,3,"[""Okay, which one of you took the last beer?"", ""Not me."", ""I had a soda.""]",So it just walked out by itself? Unbelievable!
+508,disgust,3,"[""Is that your gym towel on the table?"", ""Yeah. I've had it since college, never washed it once."", ""Never?""]","Oh, that's foul. Off the table!"
+509,neutral,3,"[""What floor are you on?"", ""Fourth."", ""Is there an elevator?""]","There is, but it's slow."
+510,joy,3,"[""Okay, so what do we owe?"", ""Actually... it's taken care of."", ""What do you mean?""]","I paid it! Happy anniversary, you two!"
+511,anger,1,"[""Technically, I never said I'd pick you up.""]","I stood outside that airport for three hours, Jeff!"
+512,neutral,2,"[""What's in the bag?"", ""Just groceries.""]",Need a hand?
+513,neutral,3,"[""Did the package come?"", ""There's a slip on the door."", ""From UPS?""]",FedEx.
+514,joy,0,[],We got the apartment! The one with the balcony!
+515,anger,3,"[""Mom, I'm thirty-two."", ""I know how old you are, I was there."", ""Then stop setting me up with dentists!""]","I mean it! No more dentists, no more accountants, no more anybody!"
+516,disgust,3,"[""I'm seeing this guy who still lives with his mom."", ""That's fine, lots of people do."", ""She still cuts his meat for him.""]","Oh, no. No, no, no. That's just wrong."
+517,neutral,1,"[""What time is your appointment?""]",Two fifteen.
+518,surprise,3,"[""Dad called."", ""What'd he want?"", ""He's getting married. To his yoga instructor.""]",Dad? Married? He swore he'd never do it again!
+519,sadness,1,"[""Are you okay? You look like you've been crying.""]",We had to put Biscuit to sleep this morning.
+520,neutral,3,"[""What's your sister like?"", ""A lot like me, actually."", ""Older or younger?""]",Two years older. She's a nurse.
+521,surprise,3,"[""So the guy I've been seeing..."", ""The pilot?"", ""Turns out he's not a pilot. And he's married.""]",He's married?!
+522,neutral,3,"[""Did you guys order already?"", ""Not yet, we were waiting for you."", ""Oh, great. What's good here?""]",The burgers.
+523,anger,3,"[""I just think you overreacted a little."", ""I overreacted?"", ""Yeah. A little.""]","He threw my clothes out the window, Sarah!"
+524,joy,3,"[""Is this the dress?"", ""Turn around, let me see the back."", ""Well?""]","Oh, it's perfect! You look beautiful!"
+525,neutral,2,"[""Do you have change for a twenty?"", ""Let me check.""]",I've got two tens. Will that work?
+526,surprise,1,"[""I'm a vegetarian now, by the way.""]",You? You ate three hot dogs on Sunday!
+527,neutral,1,"[""Which way to the subway?""]","Two blocks down, then left."
+528,disgust,0,[],"Ugh, somebody stuck gum under the table. It's on my hand!"
+529,disgust,3,"[""My boss made his assistant pick up his dry cleaning."", ""That's not so bad."", ""On her wedding day.""]",What a slimeball.
+530,anger,3,"[""Ma'am, you'll have to wait in line like everyone else."", ""I have been waiting! For an hour!"", ""Then you'll have to wait a little longer.""]",I want to talk to your manager. Right now!
+531,joy,0,[],Yes! High score!
+532,neutral,3,"[""What are you doing for lunch?"", ""I brought leftovers."", ""From last night?""]",Yeah. There's lasagna if you want some.
+533,neutral,3,"[""When did you start doing yoga?"", ""About a year ago."", ""Is it hard?""]",Some poses. You get used to it.
+534,surprise,3,"[""Okay, your results are in."", ""Just tell me."", ""You're not allergic to cats.""]",I'm not? I've been sneezing for thirty years!
+535,neutral,1,"[""Is that the same jacket from last winter?""]","Same one, yeah."
+536,neutral,3,"[""You've got a meeting with the producer?"", ""Tomorrow at ten."", ""What's the part?""]",A cop. Two lines in the first scene.
+537,neutral,2,"[""Are you guys staying for dinner?"", ""We can't, the babysitter leaves at nine.""]","Okay, next time."
+538,neutral,0,[],Did anyone take the paper? I wanted the crossword.
+539,anger,3,"[""Why are all my plants on the fire escape?"", ""They were blocking the light."", ""They're plants! They need the light!""]",And now they'll freeze!
+540,joy,3,"[""Did you talk to your dad?"", ""Yeah. For like two hours."", ""Is he still mad?""]",No! We're okay. We're actually okay! He's coming to the wedding!
+541,anger,3,"[""You were supposed to meet me at six."", ""I know, I'm sorry, I was at Mike's."", ""We were just playing some video games.""]",Video games? I sat at that bar alone for two hours!
+542,joy,3,"[""Hey, it's snowing!"", ""Real snow? Like, sticking?"", ""Look outside!""]","Ooh, let's build a snowman! Get your mittens!"
+543,sadness,1,"[""Are you and Brian gonna try long distance?""]",He doesn't want to.
+544,sadness,2,"[""Hey, I heard about the restaurant."", ""I'm really sorry, man.""]",Twelve years. Now it's a phone store.
+545,neutral,3,"[""How'd you get here so fast?"", ""Took a cab."", ""From uptown?""]",Traffic was light for once.
+546,surprise,1,"[""Your mom and my mom are going on a cruise together.""]",A cruise? They've met once!
+547,neutral,3,"[""What's in this?"", ""Chicken, rice, some peppers."", ""Is it spicy?""]",A little.
+548,anger,3,"[""Honey, I told Ted he could stay with us for a while."", ""Ted? College roommate Ted?"", ""Just until he finds a place.""]",Last time Ted stayed 'a while' it was four months! Absolutely not!
+549,neutral,0,[],"Okay, I'll pick up the cake and you get the balloons."
+550,joy,3,"[""Mr. Delaney? Your test results came back."", ""Okay. Just tell me."", ""Everything looks completely normal.""]","Oh, thank God!"
+551,sadness,3,"[""Come to the reunion with us."", ""I don't think so."", ""Why not? Everybody's gonna be there.""]","That's the problem. They've all got families and houses, and I've got a studio and a goldfish."
+552,neutral,3,"[""Do you still have that ladder?"", ""In the storage room downstairs."", ""Can I borrow it this weekend?""]",Sure. Key's on the hook by the door.
+553,sadness,3,"[""Did you call your brother?"", ""He didn't pick up."", ""Maybe he's just busy.""]",He's been busy for two years now.
+554,anger,3,"[""Did you do the dishes?"", ""I'll do them later."", ""You said that yesterday.""]","And the day before! I'm not your maid, Rick!"
+555,neutral,3,"[""Which train do I take?"", ""The A to 59th, then transfer."", ""To which line?""]",The 1. It stops right by the hospital.
+556,joy,2,"[""I went back to the store."", ""Did they take it back?""]",Full refund! And a free blender!
+557,joy,0,[],"It's Friday, it's payday, and I'm wearing my good shoes! Let's go out!"
+558,neutral,3,"[""Where's Tony these days?"", ""He moved to Philly."", ""For work?""]","Yeah, engineering."
+559,anger,3,"[""Somebody ate my yogurt."", ""Which one?"", ""The one with my name on it.""]",In marker! What is wrong with people?!
+560,neutral,3,"[""Is it a big wedding?"", ""About a hundred and fifty people."", ""Church or reception hall?""]","Both. Ceremony at noon, party after."
+561,neutral,3,"[""Did you guys finish the puzzle?"", ""Almost. We're missing like four pieces."", ""Did you check under the couch?""]",Not yet.
+562,neutral,0,[],Your mom called. She said call her back after six.
+563,neutral,3,"[""How do you know Beth?"", ""We work together."", ""At the hospital?""]","No, the bookstore. She does weekends."
+564,neutral,3,"[""Do you have a pen I can borrow?"", ""Blue or black?"", ""Either one.""]",Here. Keep it.
+565,neutral,3,"[""What's the Wi-Fi password?"", ""It's on the fridge."", ""Under the magnet?""]",The pizza one.
+566,surprise,3,"[""Who's the guy in the picture?"", ""That's my husband."", ""Your what?""]",You're married? You never said a word!
+567,neutral,3,"[""How long to get to your parents' place?"", ""About an hour and a half."", ""By car?""]",By train. My dad picks us up at the station.
+568,surprise,3,"[""Have you seen the new guy in 4B?"", ""No, why?"", ""He's a magician. Like, a famous one. He was on TV.""]",No way! The guy with the doves?
+569,neutral,3,"[""Want me to drive?"", ""No, I'm okay."", ""You've been driving for five hours.""]","Okay, let's switch at the next exit."
+570,neutral,0,[],I looked it up. The museum's free on Wednesdays.
+571,surprise,3,"[""I finally met Carla's parents."", ""How'd it go?"", ""Turns out her dad was my high school gym teacher.""]",Coach Hoffman?!
+572,neutral,3,"[""Is it just you tonight?"", ""Two more are coming."", ""Would you like to wait at the bar?""]",Sure. Can I see a menu while we wait?
+573,neutral,0,[],"Rent's due on the first, so just leave a check on my desk."
+574,joy,3,"[""I went to the open mic last night."", ""Did you actually go up?"", ""I did. I sang the whole song.""]","And people clapped! Like, really clapped!"
+575,neutral,3,"[""Which one is yours?"", ""The red one with the dent."", ""On the bumper?""]",On the door. Someone backed into me.
+576,joy,2,"[""Did you make this?"", ""Every stitch. Do you like it?""]",I love it!
+577,neutral,3,"[""Is this your first time in New York?"", ""Second. I came once as a kid."", ""What brings you back?""]",A conference.
+578,disgust,0,[],"Ew, there's a Band-Aid floating in the pool!"
+579,neutral,1,"[""What are you cooking?""]",Just pasta. There's enough for two.
+580,anger,3,"[""You read my journal?"", ""Only one page."", ""The one about me, so technically it's my business.""]",Your business?! Get out of my room! Now!
+581,anger,3,"[""Can you move your car?"", ""In a minute."", ""You're blocking my driveway.""]",Now! Move it!
+582,joy,3,"[""I talked to Grandpa today."", ""How's he doing?"", ""Great. He wants to teach you to fish this summer.""]","At the lake house? Oh, that's the best!"
+583,neutral,3,"[""What size do you wear?"", ""Usually a medium."", ""These run a little small.""]",I'll try a large.
+584,sadness,3,"[""Did you hear? The coffee place is closing."", ""No! Why?"", ""The rent tripled.""]",That's where I met all of you.
+585,disgust,3,"[""This guy at the bar kept calling me 'sweet cheeks.'"", ""Ugh."", ""Then he licked his thumb and fixed my eyebrow.""]","With his spit? On your face? Oh, I wanna throw up."
+586,anger,3,"[""Look, it's just a parking ticket."", ""It's the fifth one."", ""So?""]","So they booted the car, Danny! Because you keep parking at the hydrant!"
+587,joy,2,"[""The landlord finally fixed the heat."", ""Seriously?""]",Feel that! It's like Miami in here!
+588,neutral,3,"[""How did you get into photography?"", ""My uncle gave me an old camera."", ""How old were you?""]","Twelve, maybe thirteen."
+589,neutral,3,"[""Should we take the stairs?"", ""How many floors?"", ""Seven.""]",Let's wait for the elevator.
+590,joy,0,[],"Hey, everybody! Becky said yes! We're getting married!"
+591,neutral,0,[],I need everyone's dates for the beach house by Friday.
+592,neutral,1,"[""Who's on the phone?""]",My landlord. It's about the radiator.
+593,neutral,1,"[""Rice or fries with that?""]","Rice, please."
+594,joy,3,"[""Do you remember this?"", ""Is that the mixtape I made you in college?"", ""I still play it. Every song.""]","Oh, I love that you kept it! Put it on, put it on!"
+595,neutral,3,"[""Where's the party?"", ""Jenna's place, on Bleecker."", ""What number?""]",Two eighty-one. Buzz 3C.
+596,neutral,3,"[""Did you sign the lease?"", ""Not yet. I'm meeting the landlord tomorrow."", ""Is it one year?""]","Two, but I can get out after one."
+597,disgust,3,"[""Did you know Doug's never been to a dentist?"", ""Never?"", ""He says he just chews a lot of gum.""]","Well, that explains the breath. Gross."
+598,neutral,3,"[""How's the new job?"", ""Fine. Lots of training right now."", ""What are the hours like?""]","Nine to five, and every other Saturday."
+599,neutral,3,"[""Is everybody here?"", ""Still waiting on Paul."", ""Should we start without him?""]",Five more minutes.
+600,surprise,3,"[""So I finally told my landlord about the leak."", ""And?"", ""He's coming up to fix it himself. Tonight.""]","Wait, Mr. Kowalski? He actually answered the phone?"
+601,surprise,2,"[""I ran into Gary at the bank today."", ""He was cashing a giant check. He won the lottery!""]",Gary?! Shut up!
+602,joy,3,"[""Okay, close your eyes."", ""Are they closed? No peeking!"", ""Okay... now open them!""]","A puppy! Oh, look at his little ears!"
+603,neutral,3,"[""Do we have any more coffee filters?"", ""Check the drawer by the sink."", ""Not there.""]",Try the cabinet over the fridge.
+604,surprise,2,"[""So I'm moving to Seattle."", ""Next week.""]",Next week?!
+605,neutral,1,"[""What time does the movie start?""]","Seven-thirty, I think."
+606,anger,0,[],Who keeps eating my yogurt?!
+607,neutral,3,"[""I'm heading to the store."", ""Can you grab some milk?"", ""Whole or skim?""]","Uh, skim. And maybe some bread."
+608,anger,3,"[""Hey, so I borrowed your car last night."", ""My car? The one I said nobody touches?"", ""Relax, it's fine. There's just a teeny scratch on the door.""]",You scratched my car? Give me those keys!
+609,neutral,1,"[""Is the laundromat on Bleecker still open?""]","Till ten, I think."
+610,disgust,3,"[""Want half my sandwich?"", ""What's in it?"", ""Tuna, peanut butter and pickles.""]",Ew! Get it away from me!
+611,surprise,3,"[""So how was the blind date?"", ""Well, he showed up."", ""With his mother.""]",He brought his mom?
+612,anger,3,"[""Okay, I'm sorry, I didn't think you'd find out."", ""Find out what?"", ""That I read your diary.""]",You read my diary?! That's private! Get out of my room!
+613,neutral,1,"[""Where's Dan?""]",He went to pick up his sister at the airport.
+614,joy,1,"[""We got the apartment!""]",Ahh! That's fantastic! When can we see it?
+615,anger,3,"[""Can you please turn the music down?"", ""It's not even that loud."", ""It's two in the morning!""]",I have to be at work at six! Turn it off or I swear that stereo goes out the window!
+616,neutral,3,"[""So what are you guys doing this weekend?"", ""Not much. Maybe a movie."", ""What about you?""]",Helping my brother move.
+617,neutral,3,"[""Did you get the mail?"", ""Yeah, it's on the counter."", ""Anything for me?""]",Just a catalog and the phone bill.
+618,surprise,3,"[""I ran into your ex at the gym."", ""Which one?"", ""Mark. He's a personal trainer now.""]",Mark? Lazy Mark?
+619,anger,0,[],Don't touch my stuff!
+620,neutral,1,"[""What are you reading?""]",It's a book about the history of salt.
+621,joy,2,"[""So, uh, I have some news."", ""I got the part in the play!""]",I knew it!
+622,joy,1,"[""I made you pancakes.""]","Aww, with chocolate chips! You're the best!"
+623,surprise,3,"[""Did you see what Linda's wearing?"", ""No, what?"", ""Her wedding dress. To the grocery store.""]",To the grocery store?!
+624,neutral,3,"[""I need to return these shoes."", ""What's wrong with them?"", ""They're half a size too small.""]",Do you still have the receipt?
+625,anger,3,"[""Where were you? We said eight o'clock."", ""I got caught up at work."", ""You could have called.""]","I sat here for two hours like an idiot, Paul!"
+626,neutral,3,"[""Okay, who ordered the decaf?"", ""That's mine."", ""And the blueberry muffin?""]",That's hers.
+627,anger,3,"[""Your mom called. She's sorry about your job."", ""How does she know about my job?"", ""I might have mentioned it.""]",You told my mother? I said don't tell anyone! Anyone!
+628,disgust,3,"[""What is that smell?"", ""I think it's coming from the fridge."", ""Oh, that's my cheese from Christmas.""]","It's April! Ugh, I can taste it in the air."
+629,surprise,0,[],"Wait, you're married?!"
+630,surprise,3,"[""So, I signed up for the marathon."", ""You? Running?"", ""Twenty-six miles.""]","Wait, the whole thing? Seriously?"
+631,joy,3,"[""Okay, so the bakery called."", ""And?"", ""They want me to start Monday. As head pastry chef.""]","Oh, honey, that's huge! We have to celebrate!"
+632,anger,3,"[""Did you eat the last piece of cake?"", ""Was I not supposed to?"", ""It was for my birthday tomorrow.""]",I told you that like five times! Five!
+633,neutral,2,"[""Hey, do you know where the remote is?"", ""Did you check the couch?""]","Yeah, it's not there."
+634,neutral,3,"[""So how long have you lived here?"", ""About three years."", ""Do you like the neighborhood?""]",It's okay. Kind of noisy at night.
+635,neutral,3,"[""Is the laundry room open?"", ""Till ten."", ""Do I need quarters?""]",There's a change machine by the dryers.
+636,surprise,3,"[""I just saw Dave come out of the jewelry store."", ""So?"", ""With a ring box.""]",No way. Dave's proposing?
+637,neutral,3,"[""Can I borrow your umbrella?"", ""Sure, it's by the door."", ""I'll bring it back tonight.""]","Okay, no rush."
+638,neutral,3,"[""What did the doctor say?"", ""Just a sprain."", ""So no cast?""]",Nope. Just ice.
+639,neutral,3,"[""Wanna split a cab?"", ""Where are you headed?"", ""Uptown, around 80th.""]","I'm going downtown, actually."
+640,joy,3,"[""Remember our first apartment?"", ""The one with the bathtub in the kitchen?"", ""Yes!""]","I loved that place! Remember the parties, and the guy downstairs banging on the ceiling with a broom?"
+641,neutral,2,"[""I'm thinking of getting bangs."", ""Really?""]","Yeah, I saw a picture in a magazine."
+642,neutral,3,"[""Okay, the reservation's at eight."", ""Under what name?"", ""Mine.""]",Okay. See you there.
+643,anger,3,"[""So I invited Brad to the party."", ""Brad? My ex-boyfriend Brad?"", ""He's my friend too!""]",He cheated on me with my cousin! You don't get to be friends with him!
+644,neutral,3,"[""What's the soup today?"", ""Minestrone."", ""Is it vegetarian?""]",I think so. Let me ask the kitchen.
+645,neutral,1,"[""Did you call the plumber?""]",He's coming Thursday.
+646,joy,3,"[""Okay, I've got the tickets."", ""Front row?"", ""Front row, center.""]",Yes! This is gonna be the best night ever!
+647,neutral,3,"[""Hi, I'm here to see Dr. Klein."", ""Do you have an appointment?"", ""At two o'clock.""]",Have a seat. He'll be right with you.
+648,neutral,3,"[""Where do you want the couch?"", ""Uh, against that wall."", ""This one?""]","No, the other one. By the window."
+649,surprise,3,"[""My parents are retiring to Florida."", ""That's nice."", ""And my dad wants to be a magician.""]",A magician?
+650,joy,3,"[""You're not gonna believe this."", ""What?"", ""My sister's having twins!""]",Twins! That's wonderful! Two babies to spoil!
+651,neutral,3,"[""Did you finish the report?"", ""Almost."", ""When can I see it?""]",I'll email it to you by five.
+652,neutral,3,"[""So what does your dad do?"", ""He's an orthodontist."", ""Like braces?""]","Yep. Braces, retainers, that kind of thing."
+653,surprise,0,[],Is that a tattoo?!
+654,disgust,3,"[""My uncle Larry's coming to dinner."", ""The one who chews with his mouth open?"", ""And picks his teeth with a fork.""]",Ugh. At the table. In front of everybody.
+655,neutral,3,"[""Which train do I take to Brooklyn?"", ""The F."", ""From here?""]","Walk two blocks east, and the station's right on the corner, across from the bank."
+656,neutral,3,"[""You want to come to the museum Saturday?"", ""Which one?"", ""Natural History.""]",Sure. What time?
+657,surprise,1,"[""I'm thirty-eight.""]",Thirty-eight? Get out!
+658,neutral,3,"[""I think I left my keys at the restaurant."", ""Did you call them?"", ""They're closed until five.""]",Take my spare.
+659,neutral,0,[],"So the meeting got moved to Tuesday, and they want everybody to bring their notes from last quarter."
+660,anger,3,"[""Hey, I wore your blue sweater to the party."", ""My good sweater?"", ""Somebody spilled wine on it.""]",Of course they did. Stay out of my closet!
+661,anger,3,"[""Sir, you'll have to wait in line."", ""I've been in line forty minutes."", ""Then a few more won't hurt.""]",A few more? I'm gonna miss my flight!
+662,neutral,3,"[""What are you making?"", ""Lasagna."", ""From scratch?""]",Yeah. Grandma's recipe.
+663,neutral,3,"[""Have you met the new guy on the fourth floor?"", ""Not yet."", ""He's a pilot, apparently.""]",Which airline?
+664,joy,3,"[""So, here's your present."", ""You didn't have to get me anything."", ""Just open it.""]",The snow globe from the shop window! You remembered!
+665,joy,3,"[""Guess who passed her driving test!"", ""No!"", ""First try!""]",Woo-hoo! Road trip!
+666,anger,1,"[""You're late again.""]","Don't start with me, okay? I've had a lousy day."
+667,anger,3,"[""Did you fix the sink yet?"", ""I'll do it this weekend."", ""That's what you said last weekend. And the one before.""]",Then call a plumber and get off my back!
+668,sadness,2,"[""Did you hear back from the gallery?"", ""Yeah. They went with someone else.""]","I really thought this one was gonna happen, you know?"
+669,neutral,3,"[""So who's bringing the chips?"", ""I am."", ""And drinks?""]",Steve's got drinks.
+670,sadness,1,"[""Are you okay? You've been quiet all night.""]",Grandpa's not doing so well. They moved him to the hospital.
+671,surprise,3,"[""Okay, so I have to tell you something."", ""Uh-oh."", ""I used to be a ballet dancer.""]",You? In tights?
+672,anger,3,"[""I'm sorry I forgot about dinner."", ""You forgot."", ""Something came up at work.""]",Something always comes up!
+673,surprise,2,"[""Hey, did you know the coffee house is closing?"", ""Next month, apparently.""]",Closing?! Since when?
+674,surprise,3,"[""So, uh, I ran into Jenny at the mall."", ""And?"", ""She's pregnant.""]",Jenny's pregnant?! Whoa!
+675,joy,3,"[""How did the interview go?"", ""Well..."", ""I start Monday!""]","I knew it! Drinks tonight, my treat!"
+676,joy,3,"[""Hey, look what I found in the closet."", ""Is that my old guitar?"", ""Still has the stickers on it.""]","Oh man, I missed this thing! Come here, baby!"
+677,neutral,3,"[""Do you know when the bus comes?"", ""Every fifteen minutes."", ""Even on Sundays?""]",It's every half hour on Sundays.
+678,neutral,3,"[""What's in the box?"", ""Old photo albums."", ""From where?""]",My mom's attic.
+679,joy,3,"[""So, my dad finally agreed to meet you."", ""Really?"", ""Dinner. Friday night.""]","Finally! Okay, I'm wearing the good tie!"
+680,surprise,3,"[""Where's Marcy?"", ""She quit."", ""Walked out in the middle of her shift.""]","Whoa, seriously? Marcy?"
+681,neutral,3,"[""Did you return the library books?"", ""Most of them."", ""Which ones are left?""]",The two on the coffee table.
+682,joy,3,"[""Here, I knitted you a scarf."", ""You knitted this?"", ""Took me three weeks.""]",I love it! I'm never taking it off!
+683,disgust,3,"[""So I found a hair in my soup."", ""Did you send it back?"", ""Nah, I just pulled it out and kept eating.""]","You kept eating? Oh, I think I'm gonna be sick."
+684,anger,0,[],That's the third time this week you've parked in my spot!
+685,neutral,2,"[""Hey, what's the wifi password?"", ""It's on the fridge.""]","Oh, okay. Thanks."
+686,neutral,3,"[""When's your sister's flight?"", ""It lands at four."", ""JFK or LaGuardia?""]",LaGuardia.
+687,joy,2,"[""Mom called. She's coming for Thanksgiving."", ""And she's bringing her pecan pie.""]",The pie! Yes!
+688,neutral,3,"[""So what do you do?"", ""I'm in advertising."", ""Oh, like commercials?""]","Mostly print. Magazines, billboards, the ads on the sides of buses, that kind of stuff."
+689,neutral,3,"[""Did you water the plants?"", ""Just the ones in the kitchen."", ""What about the fern?""]",I'll get it after lunch.
+690,joy,0,[],"Ha! I won! Pay up, everybody!"
+691,neutral,2,"[""Hi, can I get a table for two?"", ""Inside or out?""]","Inside, please."
+692,neutral,3,"[""How was the conference?"", ""Long."", ""Where was it again?""]",Philadelphia.
+693,neutral,2,"[""What's this for?"", ""It's the form for your parking permit.""]",Do I sign at the bottom?
+694,neutral,3,"[""So you're a teacher?"", ""Third grade."", ""What school?""]",Lincoln Elementary.
+695,neutral,3,"[""Want to watch something?"", ""Sure. What's on?"", ""There's a documentary about penguins.""]","Okay, put it on."
+696,fear,3,"[""Did you hear that?"", ""Hear what?"", ""That noise. Like scratching. Inside the wall.""]","Oh God, it's a rat. It's a rat, isn't it? I am not sleeping here tonight!"
+697,anger,3,"[""You gave my number to your cousin?"", ""He seemed nice!"", ""He's called me eleven times today!""]",Stop laughing! It's not funny!
+698,neutral,3,"[""Where'd you get that lamp?"", ""A flea market in Jersey."", ""How much?""]",Twelve bucks.
+699,neutral,0,[],Has anyone seen my blue folder?
+700,surprise,3,"[""I think I'm gonna shave my head."", ""Ha-ha."", ""No, really. Tomorrow.""]",Are you serious?
+701,surprise,3,"[""Did you see the new barista?"", ""No, why?"", ""It's your old roommate. Barry.""]",Barry? Barry from college?!
+702,anger,3,"[""I'm sorry, but we gave your table away."", ""We had a reservation!"", ""You were fifteen minutes late.""]",The subway was stuck! Get me the manager!
+703,joy,2,"[""Well, the doctor called with the results."", ""And?""]",It's nothing! It's totally benign! I'm fine!
+704,disgust,3,"[""Did you see Greg at the party?"", ""Yeah, he was hitting on everybody."", ""Including the bride's mother.""]",Ugh. That man is such a pig.
+705,surprise,3,"[""So what did you get on the test?"", ""A hundred."", ""Out of a hundred.""]",You?! A perfect score?
+706,neutral,3,"[""Who's picking up Grandma from the airport?"", ""Her flight lands at four."", ""I can't, I'm working till five.""]",Then I'll take the subway out there.
+707,neutral,3,"[""Did you lock the back door?"", ""I think so."", ""Can you check?""]","Okay, hang on."
+708,sadness,3,"[""Hey, where's your cat?"", ""She's at my mom's now."", ""How come?""]",New landlord doesn't allow pets. The apartment's so quiet without her.
+709,sadness,3,"[""Are you coming to Kate's going-away party?"", ""When is it?"", ""Friday. She leaves for London on Sunday.""]",I can't believe she's really leaving. It's not gonna be the same around here without her.
+710,neutral,3,"[""What size do you wear?"", ""Medium, usually."", ""Shirts or pants?""]","Both, I guess."
+711,disgust,3,"[""Here, taste this."", ""What is it?"", ""Liver smoothie. It's very healthy.""]",Blech! That's vile! Why would you make that?
+712,neutral,3,"[""Who's watching the dog this weekend?"", ""My neighbor."", ""Does she know about the pills?""]","Yeah, I left a note."
+713,joy,3,"[""Oh, I love this song!"", ""Me too!"", ""Come on, dance with me!""]","Woo! Okay, spin me!"
+714,neutral,3,"[""Do you have this in red?"", ""Let me check in the back."", ""Thanks.""]",We only have it in blue and black.
+715,neutral,3,"[""How do you want your eggs?"", ""Scrambled."", ""Toast?""]","Wheat, please."
+716,anger,2,"[""Who used my razor?"", ""Uh, I might have borrowed it.""]",Again? Buy your own stuff for once!
+717,neutral,3,"[""Where's the nearest pharmacy?"", ""There's one on Bleecker."", ""Is it open late?""]","Till midnight, I think."
+718,neutral,3,"[""So what's the plan for tomorrow?"", ""Brunch at eleven."", ""Where?""]",That French place on Bedford.
+719,joy,3,"[""I talked to your boss."", ""And?"", ""You're getting the corner office.""]",Yes! A window!
+720,surprise,3,"[""You know that guy who sits by the window?"", ""The one with the laptop?"", ""He's a famous author. Bestseller list famous.""]",Him? Get out of here!
+721,disgust,3,"[""What's in the jar?"", ""My toenail clippings."", ""I'm making a collage.""]",That is so gross. Put the lid back on!
+722,anger,3,"[""So I told everyone at work about your audition."", ""You what?"", ""I thought they'd be supportive!""]",I didn't even get the part!
+723,neutral,1,"[""What floor are you on?""]",Sixth.
+724,neutral,1,"[""Did you bring the extension cord?""]",It's in the trunk.
+725,surprise,1,"[""I sold the restaurant.""]",You sold it? Just like that?
+726,sadness,3,"[""Did Mike call you back?"", ""No."", ""It's been a week, huh?""]",Yeah. I guess he's just not interested.
+727,sadness,3,"[""You're still up?"", ""Couldn't sleep."", ""Thinking about your dad?""]",I just keep thinking I should've visited him more.
+728,neutral,3,"[""What's the score?"", ""Three to one."", ""Who's winning?""]",The Rangers.
+729,neutral,3,"[""Is there a dry cleaner around here?"", ""Right next to the deli."", ""Do they do alterations?""]",Not sure. You could ask.
+730,surprise,3,"[""You know my brother Eddie?"", ""The one in Ohio?"", ""He's in the lobby. He drove here.""]",Right now? From Ohio?
+731,anger,3,"[""Okay, don't freak out."", ""What did you do?"", ""I kind of used your credit card. For shoes.""]",My credit card?! Unbelievable!
+732,disgust,3,"[""So I haven't washed this shirt in a month."", ""A month?"", ""It's my lucky shirt.""]","Ugh, I can smell it from here! Get away from me!"
+733,neutral,3,"[""You want anything from the deli?"", ""What are you getting?"", ""Probably a turkey sandwich.""]",Get me the same.
+734,surprise,2,"[""Your mom just called."", ""She's downstairs.""]",She's here? Now?
+735,neutral,3,"[""How long is the drive?"", ""About three hours."", ""With traffic?""]",Maybe four.
+736,neutral,3,"[""What did you think of the play?"", ""The second act was long."", ""And the first?""]",It was fine. The music was okay.
+737,surprise,1,"[""I'm going to Paris tomorrow.""]",Tomorrow? Since when?
+738,neutral,3,"[""Did you finish the crossword?"", ""Almost."", ""What's left?""]",Seven down. Five-letter word for river.
+739,joy,2,"[""So I talked to the landlord."", ""He says we can paint the living room any color we want.""]",Any color? Yay! We're doing purple!
+740,neutral,3,"[""Where are you parked?"", ""Across the street."", ""At a meter?""]","Yeah, I've got about twenty minutes left on it."
+741,joy,3,"[""So how did your mom like the flowers?"", ""She cried."", ""In a good way?""]",The best way! She called me her favorite kid!
+742,joy,3,"[""Okay, the vet says Max is gonna be fine."", ""Really?"", ""He can come home tomorrow.""]","Oh, thank God! I could kiss that vet!"
+743,neutral,0,[],"So the cable guy's coming sometime between nine and twelve, so somebody has to be here to let him in."
+744,neutral,3,"[""Are you using this chair?"", ""No, take it."", ""Thanks.""]",Sure.
+745,neutral,3,"[""What's your sister's name again?"", ""Theresa."", ""And she's older?""]",Two years older. She lives in Boston.
+746,neutral,3,"[""Did the package come?"", ""Not yet."", ""It said it'd be here today.""]",Maybe this afternoon.
+747,sadness,3,"[""So how was the reunion?"", ""Fine."", ""Just fine?""]","Everybody's married with kids, and I'm still sleeping on a futon."
+748,fear,3,"[""Okay, you're up next."", ""Wait, now?"", ""Yeah, they just called your name.""]",What if I forget my lines? What if I throw up?
+749,neutral,1,"[""Do you take credit cards?""]",Only for purchases over ten dollars.
+750,neutral,3,"[""So how do you two know each other?"", ""We went to high school together."", ""Really? Where?""]",In Pittsburgh.
+751,neutral,3,"[""Does this bus go to Midtown?"", ""It does."", ""Where should I get off?""]",Forty-second Street. It's about six stops.
+752,sadness,0,[],Nobody even remembered my birthday.
+753,joy,0,[],"I love snow days! No work, hot cocoa, cartoons all morning!"
+754,joy,3,"[""Hey, did you check the lottery numbers?"", ""Not yet."", ""We got four out of six. That's two hundred bucks!""]",Two hundred bucks! Dinner's on us tonight!
+755,anger,3,"[""Hey, I think I dropped your phone in the bathtub."", ""You think?"", ""Okay, I definitely did.""]",That phone had all my numbers in it! What were you even doing with it in the bathroom?!
+756,joy,3,"[""So I took your advice and asked her out."", ""And?"", ""She said yes!""]",That's my boy!
+757,neutral,3,"[""Is it supposed to rain today?"", ""Later tonight, I think."", ""Should I bring a jacket?""]",Probably.
+758,joy,3,"[""Remember that painting I entered in the contest?"", ""The one with the horses?"", ""It won first place!""]",Congratulations! We are so framing the ribbon!
+759,neutral,3,"[""Do you know how to work the copier?"", ""Sort of."", ""How do I make it double-sided?""]",There's a button on the left that says duplex.
+760,neutral,1,"[""Who's the guy in the photo?""]",That's my cousin Phil at his graduation.
+761,neutral,3,"[""When does your lease end?"", ""In June."", ""Are you renewing?""]",Haven't decided yet.
+762,neutral,3,"[""Okay, what are we ordering?"", ""Chinese?"", ""We had Chinese yesterday.""]","Pizza, then."
+763,neutral,3,"[""What time is it?"", ""Quarter to six."", ""Is the store still open?""]","Yeah, it closes at seven."
+764,anger,3,"[""You told her I was seeing someone?"", ""I didn't know it was a secret."", ""It wasn't your business to tell!""]",Now she won't even return my calls! Thanks a lot!
+765,neutral,1,"[""Is this the line for tickets?""]","No, that's over by the fountain."
+766,neutral,2,"[""I'm gonna go grab a coffee."", ""Want anything?""]","No, I'm good, thanks."
+767,neutral,3,"[""So you work at the museum?"", ""In the gift shop."", ""What's that like?""]",It's a job. I mostly sell postcards.
+768,neutral,3,"[""Did you sign up for the softball team?"", ""Not yet."", ""Sign-ups end Friday.""]",I'll do it tomorrow.
+769,neutral,3,"[""Where did you two meet?"", ""At a wedding."", ""Whose wedding?""]",His roommate's. I was a bridesmaid.
+770,neutral,3,"[""Can you give me a ride tomorrow?"", ""What time?"", ""Around eight.""]","Sure, no problem."
+771,surprise,3,"[""Hey, have you seen my grandmother?"", ""She was here a second ago."", ""Oh, wait, there she is. On the dance floor. With the drummer.""]",That's your grandmother?!
+772,anger,3,"[""So corporate canceled our bonuses this year."", ""All of them?"", ""Every single one.""]",We worked every weekend for this!
+773,neutral,3,"[""Did you get the tickets?"", ""Yeah, row K."", ""How much were they?""]",Forty each.
+774,neutral,3,"[""So how many people are coming?"", ""Around twenty."", ""Do we have enough chairs?""]",We can borrow some from upstairs.
+775,neutral,3,"[""What's that you're drinking?"", ""Iced tea."", ""Sweetened?""]","No, just lemon."
+776,neutral,2,"[""Excuse me, is this the fourth floor?"", ""This is five.""]",Oh. Where are the stairs?
+777,anger,3,"[""The guy at the shop says it'll be another week."", ""Another week? He said Tuesday."", ""Apparently they ordered the wrong part.""]",Unbelievable. I've been taking the bus for a month!
+778,disgust,3,"[""Want to see my mole?"", ""No."", ""It's got a hair growing out of it.""]","Oh, gross! Put your shirt back on!"
+779,joy,3,"[""I can't believe it's finally done."", ""The whole apartment?"", ""Every room. Come look!""]","Wow, it looks amazing! I love the curtains!"
+780,neutral,3,"[""Where's the bathroom?"", ""Down the hall."", ""Left or right?""]",Second door on the left.
+781,joy,3,"[""Guess what came in the mail."", ""What?"", ""My acceptance letter. NYU.""]",Ahh! You got in! I'm so proud of you!
+782,sadness,3,"[""You packed up already?"", ""Yeah. Movers come at nine."", ""It's weird seeing the place empty.""]",Ten years I lived here. I'm really gonna miss it.
+783,neutral,3,"[""How was the traffic?"", ""Not bad."", ""Did you take the bridge?""]","No, the tunnel."
+784,sadness,0,[],I guess I'm eating dinner alone again.
+785,neutral,2,"[""Who's the letter from?"", ""The bank.""]",What do they want?
+786,sadness,3,"[""Did you talk to Anna?"", ""She said she needs some space."", ""What does that mean?""]",It means she's breaking up with me.
+787,neutral,3,"[""Do you have a pen?"", ""Blue or black?"", ""Doesn't matter.""]",Here.
+788,joy,2,"[""So, the band wants us to open for them."", ""At the Bowery Ballroom!""]",That's incredible! Our first real gig!
+789,joy,3,"[""My brother just had his baby."", ""Boy or girl?"", ""A girl. They named her Rose, after my grandmother.""]","Aww, Rose! That's so sweet! Got any pictures?"
+790,neutral,3,"[""Is the gym open on holidays?"", ""Most of them."", ""What about Monday?""]",Eight to four.
+791,anger,3,"[""Hey, did somebody move my plants?"", ""Yeah, I put them out on the fire escape."", ""It's twenty degrees out there!""]",They're dead! What were you thinking?!
+792,neutral,3,"[""How did you get here?"", ""I took the ferry."", ""From Staten Island?""]","Yeah, it's only twenty-five minutes."
+793,neutral,0,[],I'm gonna run down to the laundromat.
+794,neutral,3,"[""Do you know the Hendersons in 3B?"", ""A little."", ""Are they still away?""]",They're back next Sunday.
+795,joy,3,"[""So did you finish it?"", ""The puzzle? One piece left."", ""Go on, put it in.""]","Ha! Done! Five thousand pieces, baby!"
+796,joy,1,"[""Grandma's paying for the whole trip.""]","Hawaii, here we come!"
+797,neutral,3,"[""What's the name of that restaurant?"", ""Which one?"", ""The one with the red awning.""]","Oh, Luigi's."
+798,fear,3,"[""You know how to drive stick, right?"", ""Not really."", ""Well, you're about to learn. Here's the highway.""]","No, no, no, I'm gonna crash!"
+799,joy,3,"[""Here's to the happy couple!"", ""Cheers!"", ""To Tom and Amy!""]",Thank you all so much! Best day of my life!

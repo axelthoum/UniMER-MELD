@@ -1,0 +1,4 @@
+source,similarité médiane,"phrases > 0,8",exactitude entre elles,entraîné dessus -> vraies phrases
+MELD,0.4243934908467521,0.036,0.40125,0.40125
+LLM avec exemples,0.42417427653879775,0.0,0.89875,0.27125
+LLM sans exemples,0.41470541483698553,0.0056179775280898875,0.87625,0.27

@@ -1,0 +1,8 @@
+classe,MELD train complet,sous-ensemble train,sous-ensemble test,MELD train complet (%),sous-ensemble train (%),sous-ensemble test (%)
+neutre,4710,385,97,47.2,48.1,48.5
+joie,1743,137,24,17.4,17.1,12.0
+surprise,1205,90,24,12.1,11.2,12.0
+colère,1109,97,31,11.1,12.1,15.5
+tristesse,683,52,20,6.8,6.5,10.0
+dégoût,271,21,2,2.7,2.6,1.0
+peur,268,18,2,2.7,2.2,1.0

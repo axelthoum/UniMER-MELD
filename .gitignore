@@ -1,0 +1,14 @@
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+
+# Données brutes de MELD : téléchargées automatiquement par le notebook
+data/train_sent_emo.csv
+data/dev_sent_emo.csv
+data/test_sent_emo.csv
+
+# Rapport, présentation et archive de rendu : hors du dépôt
+*.docx
+*.pptx
+*.zip
+~$*

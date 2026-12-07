@@ -1,0 +1,3 @@
+méthode,exactitude,F1 pondéré,macro-F1
+Toujours « neutre »,0.485,0.3168013468013468,0.09331409331409332
+Modèle gelé + régression logistique,0.395,0.38080989064191967,0.19418040572254314

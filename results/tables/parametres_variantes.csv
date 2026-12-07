@@ -1,0 +1,3 @@
+variante,LoRA,pooling,tête W_c,total entraînable
+prototypes (7 têtes),737280,1477504,4487,2219271
+une seule tête,737280,492928,4487,1234695
