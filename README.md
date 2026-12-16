@@ -1,3 +1,29 @@
+# Emotion recognition in dialogue: reproducing UniMER on MELD
+
+**English summary** · Deep Learning project, ECE Paris (MSc year 2) · Axel Thoumyre, Valentine Mellone, Hugo Tsang, Cédric Gourhant
+
+Small-scale reproduction of **UniMER** (Qin & Anastasiu, EMNLP 2026), which recognises the emotion of each utterance in a conversation using prototype-guided attention pooling. We work text-only on the MELD dataset with a small language model (Gemma-3-270M) fine-tuned with **LoRA** (737,280 trainable parameters, 0.27% of the model).
+
+**Results (test macro-F1, %, mean ± std over 3 seeds)**
+
+| Model | CPU subset (800 / 200 utterances) | Full MELD on GPU (9,989 / 2,610) |
+|---|---|---|
+| Always "neutral" | 9.3 | 9.3 |
+| Frozen Gemma + logistic regression | 19.4 | 25.6 |
+| Single attention head (LoRA) | 18.6 ± 1.7 | 44.3 ± 0.4 |
+| Prototypes, one head per emotion (LoRA) | **21.1 ± 3.1** | **44.7 ± 0.2** |
+
+**Takeaways**
+
+- **Data is the real lever:** on full MELD, macro-F1 doubles and rare emotions (fear, disgust) start being recognised.
+- **Prototypes help only marginally** (+2.5 points on CPU, p = 0.30; +0.4 on GPU, p = 0.22): we reproduce the direction of the paper's result, not its mechanism.
+- **Extra training data, real or LLM-generated**, adds 4 to 12 points to the baseline.
+- We found and fixed a PyTorch pitfall that had silently corrupted our first training runs (section 10.2).
+
+The full report below is in French.
+
+---
+
 # Reconnaissance des émotions : UniMER sur un sous-ensemble de MELD
 
 Reproduction à petite échelle de la méthode **UniMER** pour reconnaître l'émotion de chaque réplique d'un dialogue. Le projet est mené en texte seul, sur le jeu de données MELD, avec un petit modèle de langue et sur CPU.
